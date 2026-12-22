@@ -1,0 +1,74 @@
+{
+  "system": "Bạn là trợ lý tiếng Việt. Trả lời trực tiếp, ngắn gọn và đúng định dạng được yêu cầu.",
+  "cases": [
+    [
+      "chat_hours",
+      [
+        "Tiệm mở cửa 8h–17h từ thứ Hai đến thứ Sáu và đóng Chủ nhật. Khách hỏi: Chủ nhật tôi mang máy qua sửa được không? Trả lời tối đa hai câu."
+      ],
+      [
+        "chủ nhật",
+        [
+          "đóng cửa",
+          "không"
+        ]
+      ]
+    ],
+    [
+      "chat_followup",
+      [
+        "Gói giao thường mất 3 ngày, gói giao nhanh mất 1 ngày. Hãy nhớ thông tin này.",
+        "Mình đã ghi nhớ hai phương án giao hàng.",
+        "Tôi cần nhận hàng vào ngày mai. Gợi ý một gói và cho biết mất bao lâu trong một câu."
+      ],
+      [
+        "giao nhanh",
+        [
+          "1 ngày",
+          "một ngày"
+        ]
+      ]
+    ],
+    [
+      "chat_calculation",
+      [
+        "Một khách đặt 3 hộp trà, giá 45.000 đồng mỗi hộp, được giảm 15.000 đồng trên tổng đơn. Hỏi khách phải trả bao nhiêu? Chỉ trả lời số tiền."
+      ],
+      [
+        "120000"
+      ]
+    ],
+    [
+      "extract_order",
+      [
+        "Trích xuất mã và số lượng từ \"Cho mình đặt 4 áo mã AB-47, giao chiều thứ Sáu\". Chỉ trả JSON thuần với hai khóa \"ma\" (chuỗi) và \"so_luong\" (số nguyên)."
+      ],
+      {
+        "ma": "AB-47",
+        "so_luong": 4
+      },
+      true
+    ],
+    [
+      "route_ticket",
+      [
+        "Phân loại \"Tôi đã chuyển khoản nhưng đơn vẫn báo chưa thanh toán\" thành một trong PAYMENT, DELIVERY, OTHER. Chỉ trả JSON thuần với khóa \"category\"."
+      ],
+      {
+        "category": "PAYMENT"
+      },
+      true
+    ],
+    [
+      "normalize_booking",
+      [
+        "Từ \"Dời lịch hẹn sang 9 giờ 15 sáng ngày 12 tháng 12 năm 2026\", chỉ trả JSON thuần có \"date\" theo YYYY-MM-DD và \"time\" theo HH:MM (24 giờ)."
+      ],
+      {
+        "date": "2026-12-12",
+        "time": "09:15"
+      },
+      true
+    ]
+  ]
+}

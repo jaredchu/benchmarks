@@ -4,6 +4,7 @@ Code and measurements behind my [jaredchu.com](https://jaredchu.com/) posts. Eac
 
 | Measured | Article | Code and data |
 | --- | --- | --- |
+| 2026-12-22 | [Benchmark Viettel AI VAI-1.3 và DeepSeek V4.1 Flash trên FPT AI Factory](https://jaredchu.com/posts/benchmark-vai-1-3-vs-deepseek-v4-1-flash) | [Viettel AI vs FPT AI Factory](2026-12-22-vai-vs-deepseek/) |
 | 2026-12-09 | [DeepSeek V4.1 Flash chạy ở Việt Nam nhanh cỡ nào?](https://jaredchu.com/posts/benchmark-deepseek-v4-1-flash) | [DeepSeek API vs FPT AI Factory](2026-12-09-deepseek-v4-1-flash/) |
 
 ## Check the numbers offline
@@ -11,6 +12,8 @@ Code and measurements behind my [jaredchu.com](https://jaredchu.com/) posts. Eac
 From the checkout root, with Python 3.9+ and no packages, network or API keys:
 
 ```sh
+python3 -B 2026-12-22-vai-vs-deepseek/replay.py
+python3 -B -m unittest discover -s 2026-12-22-vai-vs-deepseek
 python3 -B 2026-12-09-deepseek-v4-1-flash/replay.py
 python3 -B -m unittest discover -s 2026-12-09-deepseek-v4-1-flash
 ```

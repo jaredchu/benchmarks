@@ -11,6 +11,8 @@
 *.sqlite*
 *.csv
 !2026-12-09-deepseek-v4-1-flash/measurements.csv
+!2026-12-22-vai-vs-deepseek/measurements.csv
+!2026-12-22-vai-vs-deepseek/votes.csv
 __pycache__/
 .venv/
 .wrangler/
