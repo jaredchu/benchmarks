@@ -1,0 +1,23 @@
+# Benchmarks from The Lazy Developer
+
+Code and measurements behind my [jaredchu.com](https://jaredchu.com/) posts. Each directory is named for the measurement date, not the publishing date. The article explains the tradeoffs. The code lets you check the numbers.
+
+| Measured | Article | Code and data |
+| --- | --- | --- |
+| 2026-12-09 | [DeepSeek V4.1 Flash chạy ở Việt Nam nhanh cỡ nào?](https://jaredchu.com/posts/benchmark-deepseek-v4-1-flash) | [DeepSeek API vs FPT AI Factory](2026-12-09-deepseek-v4-1-flash/) |
+
+## Check the numbers offline
+
+From the checkout root, with Python 3.9+ and no packages, network or API keys:
+
+```sh
+python3 -B 2026-12-09-deepseek-v4-1-flash/replay.py
+python3 -B -m unittest discover -s 2026-12-09-deepseek-v4-1-flash
+```
+
+Offline replay recomputes the published tables from a fixed, sanitized dataset. A fresh measurement is a different experiment: deployments, prices, cache state, routing and traffic can change. Live runs are optional and can incur charges. Keep credentials and new raw captures outside this checkout.
+
+## Licenses
+
+- Code and accompanying documentation: [MIT](LICENSE).
+- Published measurement data: [CC BY 4.0](DATA-LICENSE.md). See the data notice for attribution.
