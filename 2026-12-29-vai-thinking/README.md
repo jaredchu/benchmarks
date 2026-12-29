@@ -2,6 +2,8 @@
 
 Measured December 29, 2026 (ICT). This compares two API deployments on a fixed set of supplied passages, not current legal advice or a general model ranking.
 
+See the [separate output-limit experiment](LIMITS.md) for 306 additional calls at 2,048, 4,096 and 8,192 tokens. They are not part of the 2,880 main observations below.
+
 ## Recompute the results
 
 Keep the [original legal suite](../2026-12-29-vai-vs-deepseek-legal/) alongside this directory. Run here with Python 3.9+ (standard library, LF checkout):

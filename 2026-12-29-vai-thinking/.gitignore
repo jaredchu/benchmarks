@@ -1,2 +1,3 @@
-# Only the fixed, sanitized replay input.
+# Only the fixed, sanitized replay inputs.
+!/supplement.csv
 !/measurements.csv

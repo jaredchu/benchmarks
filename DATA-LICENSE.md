@@ -22,7 +22,8 @@ and `2026-12-29-vai-vs-deepseek-legal/results.json`. Suggested attribution: Jare
 The original synthetic case definitions are part of the MIT-licensed test suite.
 No rights to third-party PDFs or question banks are granted here.
 
-The same CC BY 4.0 terms apply to `2026-12-29-vai-thinking/measurements.csv`.
+The same CC BY 4.0 terms apply to `2026-12-29-vai-thinking/measurements.csv`
+and `2026-12-29-vai-thinking/supplement.csv`.
 Suggested attribution: Jared Chu, *Thinking on and off: VAI-1.3 and DeepSeek V4.1 Flash*,
 measured 2026-12-29, [source data](2026-12-29-vai-thinking/),
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Indicate any changes.
