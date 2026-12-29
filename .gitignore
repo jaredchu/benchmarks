@@ -13,6 +13,7 @@
 !2026-12-09-deepseek-v4-1-flash/measurements.csv
 !2026-12-22-vai-vs-deepseek/measurements.csv
 !2026-12-22-vai-vs-deepseek/votes.csv
+!2026-12-29-vai-vs-deepseek-legal/measurements.csv
 __pycache__/
 .venv/
 .wrangler/
@@ -21,3 +22,5 @@ node_modules/
 .DS_Store
 private/
 runs/
+2026-12-29-vai-vs-deepseek-legal/*.pdf
+2026-12-29-vai-vs-deepseek-legal/inputs/

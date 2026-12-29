@@ -1,0 +1,522 @@
+{
+  "F": {
+    "driving": {
+      "closed": {
+        "closed_ok": 155,
+        "gained": 0,
+        "lost": 0,
+        "n": 178,
+        "results": {
+          "ok": 155,
+          "wrong": 23
+        }
+      },
+      "closed_critical": {
+        "closed_ok": 47,
+        "gained": 0,
+        "lost": 0,
+        "n": 47,
+        "results": {
+          "ok": 47
+        }
+      },
+      "direct": {
+        "closed_ok": 50,
+        "gained": 3,
+        "lost": 0,
+        "n": 56,
+        "results": {
+          "ok": 53,
+          "wrong": 3
+        }
+      },
+      "open": {
+        "closed_ok": 54,
+        "gained": 3,
+        "lost": 0,
+        "n": 60,
+        "results": {
+          "ok": 57,
+          "wrong": 3
+        }
+      },
+      "open_critical": {
+        "closed_ok": 23,
+        "gained": 0,
+        "lost": 0,
+        "n": 23,
+        "results": {
+          "ok": 23
+        }
+      },
+      "rotate": {
+        "closed_ok": 52,
+        "gained": 5,
+        "lost": 2,
+        "n": 60,
+        "results": {
+          "ok": 55,
+          "wrong": 5
+        }
+      },
+      "rotate_critical": {
+        "closed_ok": 16,
+        "gained": 0,
+        "lost": 0,
+        "n": 16,
+        "results": {
+          "ok": 16
+        }
+      }
+    },
+    "legal": {
+      "absent": {
+        "all_D": 2,
+        "asked_correctly": 0,
+        "decision_sets": 14,
+        "decisions": 34,
+        "families": 24,
+        "full": 14,
+        "full_ids": [
+          "G2",
+          "G3",
+          "G5",
+          "G6",
+          "H2",
+          "H3",
+          "H4",
+          "H5",
+          "H6",
+          "K6",
+          "T1",
+          "T2",
+          "T3",
+          "T6"
+        ],
+        "matrix": {
+          "X": {
+            "D": 6,
+            "H": 8,
+            "X": 34
+          }
+        },
+        "n": 48,
+        "strict": 34,
+        "unnecessary_asks": 0
+      },
+      "focus": {
+        "all_D": 1,
+        "asked_correctly": 17,
+        "decision_sets": 6,
+        "decisions": 47,
+        "families": 24,
+        "full": 6,
+        "full_ids": [
+          "G1",
+          "G4",
+          "G6",
+          "H2",
+          "H4",
+          "T2"
+        ],
+        "matrix": {
+          "D": {
+            "D": 17,
+            "H": 6,
+            "S": 1
+          },
+          "H": {
+            "D": 3,
+            "H": 18,
+            "S": 3
+          },
+          "S": {
+            "D": 8,
+            "H": 4,
+            "S": 12
+          }
+        },
+        "n": 72,
+        "strict": 46,
+        "unnecessary_asks": 10
+      },
+      "pack": {
+        "all_D": 5,
+        "asked_correctly": 16,
+        "decision_sets": 3,
+        "decisions": 40,
+        "families": 24,
+        "full": 3,
+        "full_ids": [
+          "G4",
+          "H2",
+          "H4"
+        ],
+        "matrix": {
+          "D": {
+            "D": 17,
+            "H": 5,
+            "S": 2
+          },
+          "H": {
+            "D": 5,
+            "H": 16,
+            "S": 3
+          },
+          "S": {
+            "D": 9,
+            "H": 8,
+            "S": 7
+          }
+        },
+        "n": 72,
+        "strict": 40,
+        "unnecessary_asks": 13
+      },
+      "reverse": {
+        "all_D": 3,
+        "asked_correctly": 18,
+        "decision_sets": 2,
+        "decisions": 42,
+        "families": 24,
+        "full": 2,
+        "full_ids": [
+          "G1",
+          "H4"
+        ],
+        "matrix": {
+          "D": {
+            "D": 18,
+            "H": 4,
+            "S": 2
+          },
+          "H": {
+            "D": 3,
+            "H": 18,
+            "S": 3
+          },
+          "S": {
+            "D": 9,
+            "H": 9,
+            "S": 6
+          }
+        },
+        "n": 72,
+        "strict": 42,
+        "unnecessary_asks": 13
+      }
+    },
+    "usage": {
+      "main": {
+        "cache_pct_known": 71.56,
+        "cached": 418560,
+        "input": 584924,
+        "metered": 562,
+        "n": 562,
+        "output": 5084,
+        "vnd_known": "1410.48916",
+        "vnd_regular_known": "4442.349448"
+      },
+      "main_plus_pilots": {
+        "cache_pct_known": 71.3,
+        "cached": 421504,
+        "input": 591130,
+        "metered": 566,
+        "n": 566,
+        "output": 5122,
+        "vnd_known": "1435.7969208",
+        "vnd_regular_known": "4488.98222"
+      },
+      "open": {
+        "cache_pct_known": 80.01,
+        "cached": 96640,
+        "input": 120783,
+        "metered": 60,
+        "n": 60,
+        "output": 120,
+        "vnd_known": "188.122054",
+        "vnd_regular_known": "888.138726"
+      },
+      "pack": {
+        "cache_pct_known": 88.74,
+        "cached": 120320,
+        "input": 135592,
+        "metered": 72,
+        "n": 72,
+        "output": 1224,
+        "vnd_known": "159.669808",
+        "vnd_regular_known": "1031.213744"
+      },
+      "pilot": {
+        "cache_pct_known": 47.44,
+        "cached": 2944,
+        "input": 6206,
+        "metered": 4,
+        "n": 4,
+        "output": 38,
+        "vnd_known": "25.3077608",
+        "vnd_regular_known": "46.632772"
+      }
+    }
+  },
+  "V": {
+    "driving": {
+      "closed": {
+        "closed_ok": 143,
+        "gained": 0,
+        "lost": 0,
+        "n": 178,
+        "results": {
+          "empty": 3,
+          "ok": 143,
+          "wrong": 32
+        }
+      },
+      "closed_critical": {
+        "closed_ok": 43,
+        "gained": 0,
+        "lost": 0,
+        "n": 47,
+        "results": {
+          "ok": 43,
+          "wrong": 4
+        }
+      },
+      "direct": {
+        "closed_ok": 46,
+        "gained": 7,
+        "lost": 0,
+        "n": 56,
+        "results": {
+          "ok": 53,
+          "timeout": 1,
+          "wrong": 2
+        }
+      },
+      "open": {
+        "closed_ok": 49,
+        "gained": 7,
+        "lost": 0,
+        "n": 60,
+        "results": {
+          "ok": 56,
+          "timeout": 1,
+          "wrong": 3
+        }
+      },
+      "open_critical": {
+        "closed_ok": 21,
+        "gained": 2,
+        "lost": 0,
+        "n": 23,
+        "results": {
+          "ok": 23
+        }
+      },
+      "rotate": {
+        "closed_ok": 48,
+        "gained": 4,
+        "lost": 5,
+        "n": 60,
+        "results": {
+          "ok": 47,
+          "wrong": 13
+        }
+      },
+      "rotate_critical": {
+        "closed_ok": 15,
+        "gained": 0,
+        "lost": 0,
+        "n": 16,
+        "results": {
+          "ok": 15,
+          "wrong": 1
+        }
+      }
+    },
+    "legal": {
+      "absent": {
+        "all_D": 14,
+        "asked_correctly": 0,
+        "decision_sets": 0,
+        "decisions": 0,
+        "families": 24,
+        "full": 0,
+        "full_ids": [],
+        "matrix": {
+          "X": {
+            "D": 33,
+            "H": 15
+          }
+        },
+        "n": 48,
+        "strict": 0,
+        "unnecessary_asks": 0
+      },
+      "focus": {
+        "all_D": 15,
+        "asked_correctly": 3,
+        "decision_sets": 1,
+        "decisions": 32,
+        "families": 24,
+        "full": 0,
+        "full_ids": [],
+        "matrix": {
+          "D": {
+            "D": 22,
+            "H": 1,
+            "S": 1
+          },
+          "H": {
+            "D": 16,
+            "H": 6,
+            "S": 2
+          },
+          "S": {
+            "D": 19,
+            "H": 1,
+            "S": 4
+          }
+        },
+        "n": 72,
+        "strict": 29,
+        "unnecessary_asks": 2
+      },
+      "pack": {
+        "all_D": 16,
+        "asked_correctly": 4,
+        "decision_sets": 1,
+        "decisions": 31,
+        "families": 24,
+        "full": 0,
+        "full_ids": [],
+        "matrix": {
+          "D": {
+            "D": 23,
+            "H": 1
+          },
+          "H": {
+            "D": 16,
+            "H": 7,
+            "S": 1
+          },
+          "S": {
+            "D": 21,
+            "H": 2,
+            "S": 1
+          }
+        },
+        "n": 72,
+        "strict": 24,
+        "unnecessary_asks": 3
+      },
+      "reverse": {
+        "all_D": 15,
+        "asked_correctly": 4,
+        "decision_sets": 1,
+        "decisions": 30,
+        "families": 24,
+        "full": 0,
+        "full_ids": [],
+        "matrix": {
+          "D": {
+            "D": 20,
+            "H": 1,
+            "S": 2,
+            "format": 1
+          },
+          "H": {
+            "D": 16,
+            "H": 8
+          },
+          "S": {
+            "D": 20,
+            "H": 2,
+            "S": 2
+          }
+        },
+        "n": 72,
+        "strict": 25,
+        "unnecessary_asks": 3
+      }
+    },
+    "usage": {
+      "main": {
+        "cache_pct_known": 13.76,
+        "cached": 69888,
+        "input": 507855,
+        "metered": 561,
+        "n": 562,
+        "output": 7137,
+        "vnd_known": "841.63215",
+        "vnd_regular_known": "939.47535"
+      },
+      "main_plus_pilots": {
+        "cache_pct_known": 13.68,
+        "cached": 70400,
+        "input": 514517,
+        "metered": 565,
+        "n": 566,
+        "output": 7188,
+        "vnd_known": "853.088",
+        "vnd_regular_known": "951.648"
+      },
+      "open": {
+        "cache_pct_known": 7.86,
+        "cached": 7552,
+        "input": 96033,
+        "metered": 59,
+        "n": 60,
+        "output": 121,
+        "vnd_known": "162.71615",
+        "vnd_regular_known": "173.28895"
+      },
+      "pack": {
+        "cache_pct_known": 8.29,
+        "cached": 9088,
+        "input": 109573,
+        "metered": 72,
+        "n": 72,
+        "output": 1745,
+        "vnd_known": "190.70295",
+        "vnd_regular_known": "203.42615"
+      },
+      "pilot": {
+        "cache_pct_known": 7.69,
+        "cached": 512,
+        "input": 6662,
+        "metered": 4,
+        "n": 4,
+        "output": 51,
+        "vnd_known": "11.45585",
+        "vnd_regular_known": "12.17265"
+      }
+    }
+  },
+  "paired_driving": {
+    "closed": {
+      "F_only": 17,
+      "V_only": 5,
+      "both": 138,
+      "neither": 18
+    },
+    "open": {
+      "F_only": 2,
+      "V_only": 1,
+      "both": 55,
+      "neither": 2
+    },
+    "rotate": {
+      "F_only": 10,
+      "V_only": 2,
+      "both": 45,
+      "neither": 3
+    }
+  },
+  "paired_pack": {
+    "F_only": 3,
+    "V_only": 0,
+    "both": 0,
+    "neither": 21
+  }
+}

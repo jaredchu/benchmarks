@@ -4,6 +4,7 @@ Code and measurements behind my [jaredchu.com](https://jaredchu.com/) posts. Eac
 
 | Measured | Article | Code and data |
 | --- | --- | --- |
+| 2026-12-28 to 29 | Not published | [Legal scenarios and driving questions](2026-12-29-vai-vs-deepseek-legal/) |
 | 2026-12-22 | [Benchmark Viettel AI VAI-1.3 và DeepSeek V4.1 Flash trên FPT AI Factory](https://jaredchu.com/posts/benchmark-vai-1-3-vs-deepseek-v4-1-flash) | [Viettel AI vs FPT AI Factory](2026-12-22-vai-vs-deepseek/) |
 | 2026-12-09 | [DeepSeek V4.1 Flash chạy ở Việt Nam nhanh cỡ nào?](https://jaredchu.com/posts/benchmark-deepseek-v4-1-flash) | [DeepSeek API vs FPT AI Factory](2026-12-09-deepseek-v4-1-flash/) |
 
@@ -12,13 +13,15 @@ Code and measurements behind my [jaredchu.com](https://jaredchu.com/) posts. Eac
 From the checkout root, with Python 3.9+ and no packages, network or API keys:
 
 ```sh
+python3 -B 2026-12-29-vai-vs-deepseek-legal/replay.py
+python3 -B -m unittest discover -s 2026-12-29-vai-vs-deepseek-legal
 python3 -B 2026-12-22-vai-vs-deepseek/replay.py
 python3 -B -m unittest discover -s 2026-12-22-vai-vs-deepseek
 python3 -B 2026-12-09-deepseek-v4-1-flash/replay.py
 python3 -B -m unittest discover -s 2026-12-09-deepseek-v4-1-flash
 ```
 
-Offline replay recomputes the published tables from a fixed, sanitized dataset. A fresh measurement is a different experiment: deployments, prices, cache state, routing and traffic can change. Live runs are optional and can incur charges. Keep credentials and new raw captures outside this checkout.
+Offline replay recomputes the result tables from a fixed, sanitized dataset. A fresh measurement is a different experiment: deployments, prices, cache state, routing and traffic can change. Live runs are optional and can incur charges. Keep credentials and new raw captures outside this checkout.
 
 ## Licenses
 
