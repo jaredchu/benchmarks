@@ -11,7 +11,7 @@ Code and measurements behind my [jaredchu.com](https://jaredchu.com/) posts. Eac
 
 ## Read the answers
 
-The [December 9 answer file](2026-12-09-deepseek-v4-1-flash/responses.jsonl) contains 180 DeepSeek API responses. These AI-generated answers may contain errors or omissions and are for reference only. [Regrade the answers](2026-12-09-deepseek-v4-1-flash/#inspect-and-regrade-the-deepseek-api-answers) separately from replaying measurements. This release does not include FPT AI Factory or Viettel AI answers. The 306 additional token-limit calls have only labels and measurements, not an answer archive.
+The [December 9, 2026 answer file](2026-12-09-deepseek-v4-1-flash/responses.jsonl) contains all 360 visible responses: 180 from the DeepSeek API and 180 from FPT AI Factory (`VN:DeepSeek-V4.1-Flash`). These AI-generated answers may contain errors or omissions and are for reference only. [Regrade both APIs](2026-12-09-deepseek-v4-1-flash/#inspect-and-regrade-both-apis) separately from replaying measurements. The later comparisons do not include answer files. The 306 additional token-limit calls have only labels and measurements, not an answer archive.
 
 ## Check the numbers offline
 

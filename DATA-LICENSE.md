@@ -33,4 +33,9 @@ not to these datasets. Neither notice licenses the linked blog post or third-par
 
 ## Model responses
 
-The [December 9 response file](2026-12-09-deepseek-v4-1-flash/responses.jsonl) records AI-generated outputs of the DeepSeek API for inspection and verification. They may contain errors or omissions and are for reference only. See the [DeepSeek Open Platform Terms of Service](https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html), sections 4.2 and 8.1. This repository does not grant an MIT or CC BY license for the response text.
+The [December 9, 2026 response file](2026-12-09-deepseek-v4-1-flash/responses.jsonl) records AI-generated answers for inspection and verification. They may contain errors or omissions and are for reference only. The text reflects the December 2026 test, not current behavior.
+
+- `deepseek`: DeepSeek API. See the [DeepSeek Open Platform Terms of Service](https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html), sections 4.2 and 8.1.
+- `fpt`: [VN:DeepSeek-V4.1-Flash](https://factory.fpt.ai/models/vn-deepseek-v4.1-flash) provided by FPT AI Factory.
+
+This repository does not grant an MIT or CC BY license for either provider’s response text.

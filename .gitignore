@@ -24,5 +24,5 @@ private/
 runs/
 2026-12-29-vai-vs-deepseek-legal/*.pdf
 2026-12-29-vai-vs-deepseek-legal/inputs/
-# Only the reviewed DeepSeek API subset, not other captures.
+# Only the reviewed December 9 answer file, not other captures.
 !/2026-12-09-deepseek-v4-1-flash/responses.jsonl

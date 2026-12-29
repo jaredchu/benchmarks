@@ -16,15 +16,15 @@ The [CSV](measurements.csv) is a field-limited export of the three completed run
 
 Compare APIs within each environment. The two API names do not establish identical checkpoints. [Worker clock limitations](https://developers.cloudflare.com/workers/runtime-apis/performance/) apply. p50 is the median, p95 is the nearest rank `ceil(0.95*n)`. Display milliseconds rounded half up. Compare unrounded paired timings for wins, ties are not wins. USD estimates use the dated `RATES` snapshot in [benchmark.py](benchmark.py), not invoice amounts or current quotes. DeepSeek uses its off-peak estimate and the `VN:` model uses the promotional rate from the article.
 
-## Inspect and regrade the DeepSeek API answers
+## Inspect and regrade both APIs
 
-[responses.jsonl](responses.jsonl) contains the 180 visible answers from the DeepSeek API, including calls through the SIN Worker. These are AI-generated responses to synthetic tasks. They may contain errors or omissions and are for reference only. The 180 FPT AI Factory answers are not published. Both providers remain in the timing and cost tables.
+[responses.jsonl](responses.jsonl) contains the 360 visible answers recorded on **December 9, 2026**: 180 from the DeepSeek API (`deepseek`) and 180 from FPT AI Factory (`fpt`, model `VN:DeepSeek-V4.1-Flash`). These AI-generated answers to synthetic tasks may contain errors or omissions and are for reference only. They reflect that experiment, not current service performance.
 
-Join each line to the CSV by `environment`, `round`, `case` **and** `provider` (`deepseek`). `answer` is the visible text as recorded by the client, not a corrected or reformatted answer. `finish` is the recorded finish reason. These are not raw streams. For example, `vn-fpt` describes a network route, not the provider.
+Join each line to the CSV by `environment`, `round`, `case` **and** `provider`. Compare providers by the first three fields. `vn-fpt` describes a network route, not the provider. `answer` is the visible text as recorded by the client, without corrections. `finish` is the recorded finish reason. These are not raw streams.
 
-Run `python3 -B regrade.py` in this directory. It verifies the response snapshot, checks one answer per DeepSeek API measurement and applies the original [six task checks](benchmark.py) to completed answers. Expected: **180/180**. This checks the published rule, not the quality of every possible answer. To try other grading rules, change the check in a local copy rather than editing the archive.
+Run `python3 -B regrade.py` in this directory. It verifies the response snapshot, checks one answer per measurement and applies the original [six task checks](benchmark.py). Expected: **180/180 for each API**. This checks the published rules, not general answer quality. To try other grading rules, change the check in a local copy rather than editing the archive.
 
-See the [data notice](../DATA-LICENSE.md) for the separate scope of the answer file.
+See the [data notice](../DATA-LICENSE.md#model-responses) for the separate scope of the answer file.
 
 ## Run a new measurement (optional, billable)
 
