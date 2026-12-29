@@ -4,7 +4,8 @@ Code and measurements behind my [jaredchu.com](https://jaredchu.com/) posts. Eac
 
 | Measured | Article | Code and data |
 | --- | --- | --- |
-| 2026-12-28 to 29 | Not published | [Legal scenarios and driving questions](2026-12-29-vai-vs-deepseek-legal/) |
+| 2026-12-29 | Not published | [Thinking on and off](2026-12-29-vai-thinking/) |
+| 2026-12-28 to 29 | [Cho VAI-1.3 thi đúng môn sở trường](https://jaredchu.com/posts/cho-vai-1-3-thi-dung-mon-so-truong) | [Legal scenarios and driving questions](2026-12-29-vai-vs-deepseek-legal/) |
 | 2026-12-22 | [Benchmark Viettel AI VAI-1.3 và DeepSeek V4.1 Flash trên FPT AI Factory](https://jaredchu.com/posts/benchmark-vai-1-3-vs-deepseek-v4-1-flash) | [Viettel AI vs FPT AI Factory](2026-12-22-vai-vs-deepseek/) |
 | 2026-12-09 | [DeepSeek V4.1 Flash chạy ở Việt Nam nhanh cỡ nào?](https://jaredchu.com/posts/benchmark-deepseek-v4-1-flash) | [DeepSeek API vs FPT AI Factory](2026-12-09-deepseek-v4-1-flash/) |
 
@@ -13,6 +14,8 @@ Code and measurements behind my [jaredchu.com](https://jaredchu.com/) posts. Eac
 From the checkout root, with Python 3.9+ and no packages, network or API keys:
 
 ```sh
+python3 -B 2026-12-29-vai-thinking/replay.py
+python3 -B -m unittest discover -s 2026-12-29-vai-thinking
 python3 -B 2026-12-29-vai-vs-deepseek-legal/replay.py
 python3 -B -m unittest discover -s 2026-12-29-vai-vs-deepseek-legal
 python3 -B 2026-12-22-vai-vs-deepseek/replay.py
