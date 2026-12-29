@@ -9,6 +9,10 @@ Code and measurements behind my [jaredchu.com](https://jaredchu.com/) posts. Eac
 | 2026-12-22 | [Benchmark Viettel AI VAI-1.3 và DeepSeek V4.1 Flash trên FPT AI Factory](https://jaredchu.com/posts/benchmark-vai-1-3-vs-deepseek-v4-1-flash) | [Viettel AI vs FPT AI Factory](2026-12-22-vai-vs-deepseek/) |
 | 2026-12-09 | [DeepSeek V4.1 Flash chạy ở Việt Nam nhanh cỡ nào?](https://jaredchu.com/posts/benchmark-deepseek-v4-1-flash) | [DeepSeek API vs FPT AI Factory](2026-12-09-deepseek-v4-1-flash/) |
 
+## Read the answers
+
+The [December 9 answer file](2026-12-09-deepseek-v4-1-flash/responses.jsonl) contains 180 DeepSeek API responses. These AI-generated answers may contain errors or omissions and are for reference only. [Regrade the answers](2026-12-09-deepseek-v4-1-flash/#inspect-and-regrade-the-deepseek-api-answers) separately from replaying measurements. This release does not include FPT AI Factory or Viettel AI answers. The 306 additional token-limit calls have only labels and measurements, not an answer archive.
+
 ## Check the numbers offline
 
 From the checkout root, with Python 3.9+ and no packages, network or API keys:
@@ -22,6 +26,7 @@ python3 -B -m unittest discover -s 2026-12-29-vai-vs-deepseek-legal
 python3 -B 2026-12-22-vai-vs-deepseek/replay.py
 python3 -B -m unittest discover -s 2026-12-22-vai-vs-deepseek
 python3 -B 2026-12-09-deepseek-v4-1-flash/replay.py
+python3 -B 2026-12-09-deepseek-v4-1-flash/regrade.py
 python3 -B -m unittest discover -s 2026-12-09-deepseek-v4-1-flash
 ```
 
@@ -30,4 +35,4 @@ Offline replay recomputes the result tables from a fixed, sanitized dataset. A f
 ## Licenses
 
 - Code and accompanying documentation: [MIT](LICENSE).
-- Published measurement data: [CC BY 4.0](DATA-LICENSE.md). See the data notice for attribution.
+- Published measurement data: [CC BY 4.0](DATA-LICENSE.md). See the data notice for attribution. The response text is not included in this license or the code license.

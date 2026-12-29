@@ -30,3 +30,7 @@ measured 2026-12-29, [source data](2026-12-29-vai-thinking/),
 
 The [MIT License](LICENSE) applies to the software and its documentation,
 not to these datasets. Neither notice licenses the linked blog post or third-party services.
+
+## Model responses
+
+The [December 9 response file](2026-12-09-deepseek-v4-1-flash/responses.jsonl) records AI-generated outputs of the DeepSeek API for inspection and verification. They may contain errors or omissions and are for reference only. See the [DeepSeek Open Platform Terms of Service](https://cdn.deepseek.com/policies/en-US/deepseek-open-platform-terms-of-service.html), sections 4.2 and 8.1. This repository does not grant an MIT or CC BY license for the response text.

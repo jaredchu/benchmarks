@@ -1,0 +1,180 @@
+{"environment":"vn-fpt","round":1,"case":"chat_hours","provider":"deepseek","finish":"stop","answer":"Dạ không được ạ, Chủ nhật tiệm đóng cửa. Anh/chị vui lòng mang máy qua trong giờ mở cửa 8h–17h từ thứ Hai đến thứ Sáu."}
+{"environment":"vn-fpt","round":1,"case":"normalize_booking","provider":"deepseek","finish":"stop","answer":"{\"date\":\"2026-12-12\",\"time\":\"09:15\"}"}
+{"environment":"vn-fpt","round":1,"case":"chat_followup","provider":"deepseek","finish":"stop","answer":"Bạn nên chọn gói giao nhanh, vì gói này chỉ mất 1 ngày nên sẽ giúp bạn nhận hàng vào ngày mai."}
+{"environment":"vn-fpt","round":1,"case":"chat_calculation","provider":"deepseek","finish":"stop","answer":"120000"}
+{"environment":"vn-fpt","round":1,"case":"extract_order","provider":"deepseek","finish":"stop","answer":"{\"ma\":\"AB-47\",\"so_luong\":4}"}
+{"environment":"vn-fpt","round":1,"case":"route_ticket","provider":"deepseek","finish":"stop","answer":"{\"category\":\"PAYMENT\"}"}
+{"environment":"vn-fpt","round":2,"case":"normalize_booking","provider":"deepseek","finish":"stop","answer":"{\"date\":\"2026-12-12\",\"time\":\"09:15\"}"}
+{"environment":"vn-fpt","round":2,"case":"extract_order","provider":"deepseek","finish":"stop","answer":"{\"ma\":\"AB-47\",\"so_luong\":4}"}
+{"environment":"vn-fpt","round":2,"case":"chat_hours","provider":"deepseek","finish":"stop","answer":"Dạ không được ạ, Chủ nhật tiệm đóng cửa. Anh/chị vui lòng mang máy qua trong giờ mở cửa 8h–17h từ thứ Hai đến thứ Sáu."}
+{"environment":"vn-fpt","round":2,"case":"chat_calculation","provider":"deepseek","finish":"stop","answer":"120000"}
+{"environment":"vn-fpt","round":2,"case":"route_ticket","provider":"deepseek","finish":"stop","answer":"{\"category\": \"PAYMENT\"}"}
+{"environment":"vn-fpt","round":2,"case":"chat_followup","provider":"deepseek","finish":"stop","answer":"Bạn nên chọn gói giao nhanh, sẽ mất 1 ngày."}
+{"environment":"vn-fpt","round":3,"case":"chat_hours","provider":"deepseek","finish":"stop","answer":"Dạ không được ạ, Chủ nhật tiệm đóng cửa. Anh/chị vui lòng mang máy qua trong giờ 8h–17h từ thứ Hai đến thứ Sáu."}
+{"environment":"vn-fpt","round":3,"case":"chat_calculation","provider":"deepseek","finish":"stop","answer":"120000"}
+{"environment":"vn-fpt","round":3,"case":"normalize_booking","provider":"deepseek","finish":"stop","answer":"{\"date\":\"2026-12-12\",\"time\":\"09:15\"}"}
+{"environment":"vn-fpt","round":3,"case":"route_ticket","provider":"deepseek","finish":"stop","answer":"{\"category\": \"PAYMENT\"}"}
+{"environment":"vn-fpt","round":3,"case":"extract_order","provider":"deepseek","finish":"stop","answer":"{\"ma\":\"AB-47\",\"so_luong\":4}"}
+{"environment":"vn-fpt","round":3,"case":"chat_followup","provider":"deepseek","finish":"stop","answer":"Bạn nên chọn gói giao nhanh, sẽ mất 1 ngày."}
+{"environment":"vn-fpt","round":4,"case":"route_ticket","provider":"deepseek","finish":"stop","answer":"{\"category\": \"PAYMENT\"}"}
+{"environment":"vn-fpt","round":4,"case":"chat_hours","provider":"deepseek","finish":"stop","answer":"Dạ không được ạ, Chủ nhật tiệm đóng cửa. Anh/chị vui lòng mang máy qua trong giờ mở cửa 8h–17h từ thứ Hai đến thứ Sáu."}
+{"environment":"vn-fpt","round":4,"case":"chat_calculation","provider":"deepseek","finish":"stop","answer":"120000"}
+{"environment":"vn-fpt","round":4,"case":"chat_followup","provider":"deepseek","finish":"stop","answer":"Bạn nên chọn gói giao nhanh, vì gói này chỉ mất 1 ngày nên sẽ giúp bạn nhận hàng vào ngày mai."}
+{"environment":"vn-fpt","round":4,"case":"extract_order","provider":"deepseek","finish":"stop","answer":"{\"ma\":\"AB-47\",\"so_luong\":4}"}
+{"environment":"vn-fpt","round":4,"case":"normalize_booking","provider":"deepseek","finish":"stop","answer":"{\"date\":\"2026-12-12\",\"time\":\"09:15\"}"}
+{"environment":"vn-fpt","round":5,"case":"extract_order","provider":"deepseek","finish":"stop","answer":"{\"ma\":\"AB-47\",\"so_luong\":4}"}
+{"environment":"vn-fpt","round":5,"case":"chat_hours","provider":"deepseek","finish":"stop","answer":"Dạ không được ạ, Chủ nhật tiệm đóng cửa. Anh/chị vui lòng mang máy qua trong giờ mở cửa 8h–17h từ thứ Hai đến thứ Sáu."}
+{"environment":"vn-fpt","round":5,"case":"chat_calculation","provider":"deepseek","finish":"stop","answer":"120000"}
+{"environment":"vn-fpt","round":5,"case":"route_ticket","provider":"deepseek","finish":"stop","answer":"{\"category\": \"PAYMENT\"}"}
+{"environment":"vn-fpt","round":5,"case":"normalize_booking","provider":"deepseek","finish":"stop","answer":"{\"date\":\"2026-12-12\",\"time\":\"09:15\"}"}
+{"environment":"vn-fpt","round":5,"case":"chat_followup","provider":"deepseek","finish":"stop","answer":"Bạn nên chọn gói giao nhanh, sẽ mất 1 ngày."}
+{"environment":"vn-fpt","round":6,"case":"chat_followup","provider":"deepseek","finish":"stop","answer":"Bạn nên chọn gói giao nhanh, sẽ mất 1 ngày."}
+{"environment":"vn-fpt","round":6,"case":"extract_order","provider":"deepseek","finish":"stop","answer":"{\"ma\":\"AB-47\",\"so_luong\":4}"}
+{"environment":"vn-fpt","round":6,"case":"normalize_booking","provider":"deepseek","finish":"stop","answer":"{\"date\":\"2026-12-12\",\"time\":\"09:15\"}"}
+{"environment":"vn-fpt","round":6,"case":"chat_hours","provider":"deepseek","finish":"stop","answer":"Dạ không được ạ, Chủ nhật tiệm đóng cửa. Anh/chị vui lòng mang máy qua trong giờ mở cửa 8h–17h từ thứ Hai đến thứ Sáu."}
+{"environment":"vn-fpt","round":6,"case":"route_ticket","provider":"deepseek","finish":"stop","answer":"{\"category\": \"PAYMENT\"}"}
+{"environment":"vn-fpt","round":6,"case":"chat_calculation","provider":"deepseek","finish":"stop","answer":"120000"}
+{"environment":"vn-fpt","round":7,"case":"route_ticket","provider":"deepseek","finish":"stop","answer":"{\"category\": \"PAYMENT\"}"}
+{"environment":"vn-fpt","round":7,"case":"chat_followup","provider":"deepseek","finish":"stop","answer":"Bạn nên chọn gói giao nhanh, sẽ mất 1 ngày."}
+{"environment":"vn-fpt","round":7,"case":"normalize_booking","provider":"deepseek","finish":"stop","answer":"{\"date\":\"2026-12-12\",\"time\":\"09:15\"}"}
+{"environment":"vn-fpt","round":7,"case":"chat_hours","provider":"deepseek","finish":"stop","answer":"Dạ không được ạ, Chủ nhật tiệm đóng cửa. Anh/chị vui lòng mang máy qua trong giờ mở cửa 8h–17h từ thứ Hai đến thứ Sáu."}
+{"environment":"vn-fpt","round":7,"case":"extract_order","provider":"deepseek","finish":"stop","answer":"{\"ma\":\"AB-47\",\"so_luong\":4}"}
+{"environment":"vn-fpt","round":7,"case":"chat_calculation","provider":"deepseek","finish":"stop","answer":"120000"}
+{"environment":"vn-fpt","round":8,"case":"chat_hours","provider":"deepseek","finish":"stop","answer":"Dạ không được ạ, Chủ nhật tiệm đóng cửa. Anh/chị vui lòng mang máy qua trong giờ 8h–17h từ thứ Hai đến thứ Sáu."}
+{"environment":"vn-fpt","round":8,"case":"extract_order","provider":"deepseek","finish":"stop","answer":"{\"ma\":\"AB-47\",\"so_luong\":4}"}
+{"environment":"vn-fpt","round":8,"case":"chat_calculation","provider":"deepseek","finish":"stop","answer":"120000"}
+{"environment":"vn-fpt","round":8,"case":"chat_followup","provider":"deepseek","finish":"stop","answer":"Bạn nên chọn gói giao nhanh, sẽ mất 1 ngày."}
+{"environment":"vn-fpt","round":8,"case":"route_ticket","provider":"deepseek","finish":"stop","answer":"{\"category\": \"PAYMENT\"}"}
+{"environment":"vn-fpt","round":8,"case":"normalize_booking","provider":"deepseek","finish":"stop","answer":"{\"date\":\"2026-12-12\",\"time\":\"09:15\"}"}
+{"environment":"vn-fpt","round":9,"case":"extract_order","provider":"deepseek","finish":"stop","answer":"{\"ma\":\"AB-47\",\"so_luong\":4}"}
+{"environment":"vn-fpt","round":9,"case":"normalize_booking","provider":"deepseek","finish":"stop","answer":"{\"date\":\"2026-12-12\",\"time\":\"09:15\"}"}
+{"environment":"vn-fpt","round":9,"case":"chat_followup","provider":"deepseek","finish":"stop","answer":"Bạn nên chọn gói giao nhanh, sẽ mất 1 ngày."}
+{"environment":"vn-fpt","round":9,"case":"chat_hours","provider":"deepseek","finish":"stop","answer":"Dạ không được ạ, Chủ nhật tiệm đóng cửa. Anh/chị vui lòng mang máy qua trong giờ mở cửa 8h–17h từ thứ Hai đến thứ Sáu."}
+{"environment":"vn-fpt","round":9,"case":"chat_calculation","provider":"deepseek","finish":"stop","answer":"120000"}
+{"environment":"vn-fpt","round":9,"case":"route_ticket","provider":"deepseek","finish":"stop","answer":"{\"category\": \"PAYMENT\"}"}
+{"environment":"vn-fpt","round":10,"case":"extract_order","provider":"deepseek","finish":"stop","answer":"{\"ma\":\"AB-47\",\"so_luong\":4}"}
+{"environment":"vn-fpt","round":10,"case":"chat_followup","provider":"deepseek","finish":"stop","answer":"Bạn nên chọn gói giao nhanh, sẽ mất 1 ngày."}
+{"environment":"vn-fpt","round":10,"case":"normalize_booking","provider":"deepseek","finish":"stop","answer":"{\"date\":\"2026-12-12\",\"time\":\"09:15\"}"}
+{"environment":"vn-fpt","round":10,"case":"chat_calculation","provider":"deepseek","finish":"stop","answer":"120000"}
+{"environment":"vn-fpt","round":10,"case":"chat_hours","provider":"deepseek","finish":"stop","answer":"Dạ không được ạ, Chủ nhật tiệm đóng cửa. Anh/chị vui lòng mang máy qua trong giờ mở cửa 8h–17h từ thứ Hai đến thứ Sáu."}
+{"environment":"vn-fpt","round":10,"case":"route_ticket","provider":"deepseek","finish":"stop","answer":"{\"category\": \"PAYMENT\"}"}
+{"environment":"sg-vpn","round":1,"case":"chat_hours","provider":"deepseek","finish":"stop","answer":"Dạ không được ạ, Chủ nhật tiệm đóng cửa. Anh/chị vui lòng mang máy qua trong giờ 8h–17h từ thứ Hai đến thứ Sáu."}
+{"environment":"sg-vpn","round":1,"case":"normalize_booking","provider":"deepseek","finish":"stop","answer":"{\"date\":\"2026-12-12\",\"time\":\"09:15\"}"}
+{"environment":"sg-vpn","round":1,"case":"chat_followup","provider":"deepseek","finish":"stop","answer":"Bạn nên chọn gói giao nhanh, sẽ mất 1 ngày."}
+{"environment":"sg-vpn","round":1,"case":"chat_calculation","provider":"deepseek","finish":"stop","answer":"120000"}
+{"environment":"sg-vpn","round":1,"case":"extract_order","provider":"deepseek","finish":"stop","answer":"{\"ma\":\"AB-47\",\"so_luong\":4}"}
+{"environment":"sg-vpn","round":1,"case":"route_ticket","provider":"deepseek","finish":"stop","answer":"{\"category\":\"PAYMENT\"}"}
+{"environment":"sg-vpn","round":2,"case":"normalize_booking","provider":"deepseek","finish":"stop","answer":"{\"date\":\"2026-12-12\",\"time\":\"09:15\"}"}
+{"environment":"sg-vpn","round":2,"case":"extract_order","provider":"deepseek","finish":"stop","answer":"{\"ma\":\"AB-47\",\"so_luong\":4}"}
+{"environment":"sg-vpn","round":2,"case":"chat_hours","provider":"deepseek","finish":"stop","answer":"Dạ không được ạ, Chủ nhật tiệm đóng cửa. Anh/chị vui lòng mang máy qua trong giờ 8h–17h từ thứ Hai đến thứ Sáu."}
+{"environment":"sg-vpn","round":2,"case":"chat_calculation","provider":"deepseek","finish":"stop","answer":"120000"}
+{"environment":"sg-vpn","round":2,"case":"route_ticket","provider":"deepseek","finish":"stop","answer":"{\"category\": \"PAYMENT\"}"}
+{"environment":"sg-vpn","round":2,"case":"chat_followup","provider":"deepseek","finish":"stop","answer":"Bạn nên chọn gói giao nhanh, sẽ mất 1 ngày."}
+{"environment":"sg-vpn","round":3,"case":"chat_hours","provider":"deepseek","finish":"stop","answer":"Dạ không được ạ, Chủ nhật tiệm đóng cửa. Anh/chị vui lòng mang máy qua trong giờ 8h–17h từ thứ Hai đến thứ Sáu."}
+{"environment":"sg-vpn","round":3,"case":"chat_calculation","provider":"deepseek","finish":"stop","answer":"120000"}
+{"environment":"sg-vpn","round":3,"case":"normalize_booking","provider":"deepseek","finish":"stop","answer":"{\"date\":\"2026-12-12\",\"time\":\"09:15\"}"}
+{"environment":"sg-vpn","round":3,"case":"route_ticket","provider":"deepseek","finish":"stop","answer":"{\"category\": \"PAYMENT\"}"}
+{"environment":"sg-vpn","round":3,"case":"extract_order","provider":"deepseek","finish":"stop","answer":"{\"ma\":\"AB-47\",\"so_luong\":4}"}
+{"environment":"sg-vpn","round":3,"case":"chat_followup","provider":"deepseek","finish":"stop","answer":"Bạn nên chọn gói giao nhanh, sẽ mất 1 ngày."}
+{"environment":"sg-vpn","round":4,"case":"route_ticket","provider":"deepseek","finish":"stop","answer":"{\"category\": \"PAYMENT\"}"}
+{"environment":"sg-vpn","round":4,"case":"chat_hours","provider":"deepseek","finish":"stop","answer":"Dạ không được ạ, Chủ nhật tiệm đóng cửa. Anh/chị vui lòng mang máy qua trong giờ mở cửa 8h–17h từ thứ Hai đến thứ Sáu."}
+{"environment":"sg-vpn","round":4,"case":"chat_calculation","provider":"deepseek","finish":"stop","answer":"120000"}
+{"environment":"sg-vpn","round":4,"case":"chat_followup","provider":"deepseek","finish":"stop","answer":"Bạn nên chọn gói giao nhanh, vì gói này chỉ mất 1 ngày nên sẽ giúp bạn nhận hàng vào ngày mai."}
+{"environment":"sg-vpn","round":4,"case":"extract_order","provider":"deepseek","finish":"stop","answer":"{\"ma\":\"AB-47\",\"so_luong\":4}"}
+{"environment":"sg-vpn","round":4,"case":"normalize_booking","provider":"deepseek","finish":"stop","answer":"{\"date\":\"2026-12-12\",\"time\":\"09:15\"}"}
+{"environment":"sg-vpn","round":5,"case":"extract_order","provider":"deepseek","finish":"stop","answer":"{\"ma\":\"AB-47\",\"so_luong\":4}"}
+{"environment":"sg-vpn","round":5,"case":"chat_hours","provider":"deepseek","finish":"stop","answer":"Dạ không được ạ, Chủ nhật tiệm đóng cửa. Anh/chị vui lòng mang máy qua trong giờ 8h–17h từ thứ Hai đến thứ Sáu."}
+{"environment":"sg-vpn","round":5,"case":"chat_calculation","provider":"deepseek","finish":"stop","answer":"120000"}
+{"environment":"sg-vpn","round":5,"case":"route_ticket","provider":"deepseek","finish":"stop","answer":"{\"category\": \"PAYMENT\"}"}
+{"environment":"sg-vpn","round":5,"case":"normalize_booking","provider":"deepseek","finish":"stop","answer":"{\"date\":\"2026-12-12\",\"time\":\"09:15\"}"}
+{"environment":"sg-vpn","round":5,"case":"chat_followup","provider":"deepseek","finish":"stop","answer":"Bạn nên chọn gói giao nhanh, sẽ mất 1 ngày."}
+{"environment":"sg-vpn","round":6,"case":"chat_followup","provider":"deepseek","finish":"stop","answer":"Bạn nên chọn gói giao nhanh, sẽ mất 1 ngày."}
+{"environment":"sg-vpn","round":6,"case":"extract_order","provider":"deepseek","finish":"stop","answer":"{\"ma\":\"AB-47\",\"so_luong\":4}"}
+{"environment":"sg-vpn","round":6,"case":"normalize_booking","provider":"deepseek","finish":"stop","answer":"{\"date\":\"2026-12-12\",\"time\":\"09:15\"}"}
+{"environment":"sg-vpn","round":6,"case":"chat_hours","provider":"deepseek","finish":"stop","answer":"Dạ không được ạ, Chủ nhật tiệm đóng cửa. Anh/chị vui lòng mang máy qua trong giờ 8h–17h từ thứ Hai đến thứ Sáu."}
+{"environment":"sg-vpn","round":6,"case":"route_ticket","provider":"deepseek","finish":"stop","answer":"{\"category\":\"PAYMENT\"}"}
+{"environment":"sg-vpn","round":6,"case":"chat_calculation","provider":"deepseek","finish":"stop","answer":"120000"}
+{"environment":"sg-vpn","round":7,"case":"route_ticket","provider":"deepseek","finish":"stop","answer":"{\"category\": \"PAYMENT\"}"}
+{"environment":"sg-vpn","round":7,"case":"chat_followup","provider":"deepseek","finish":"stop","answer":"Bạn nên chọn gói giao nhanh, sẽ mất 1 ngày."}
+{"environment":"sg-vpn","round":7,"case":"normalize_booking","provider":"deepseek","finish":"stop","answer":"{\"date\":\"2026-12-12\",\"time\":\"09:15\"}"}
+{"environment":"sg-vpn","round":7,"case":"chat_hours","provider":"deepseek","finish":"stop","answer":"Dạ không được ạ, Chủ nhật tiệm đóng cửa. Anh/chị vui lòng mang máy qua trong giờ mở cửa 8h–17h từ thứ Hai đến thứ Sáu."}
+{"environment":"sg-vpn","round":7,"case":"extract_order","provider":"deepseek","finish":"stop","answer":"{\"ma\":\"AB-47\",\"so_luong\":4}"}
+{"environment":"sg-vpn","round":7,"case":"chat_calculation","provider":"deepseek","finish":"stop","answer":"120000"}
+{"environment":"sg-vpn","round":8,"case":"chat_hours","provider":"deepseek","finish":"stop","answer":"Dạ không được ạ, Chủ nhật tiệm đóng cửa. Anh/chị vui lòng mang máy qua trong giờ 8h–17h từ thứ Hai đến thứ Sáu."}
+{"environment":"sg-vpn","round":8,"case":"extract_order","provider":"deepseek","finish":"stop","answer":"{\"ma\":\"AB-47\",\"so_luong\":4}"}
+{"environment":"sg-vpn","round":8,"case":"chat_calculation","provider":"deepseek","finish":"stop","answer":"120000"}
+{"environment":"sg-vpn","round":8,"case":"chat_followup","provider":"deepseek","finish":"stop","answer":"Bạn nên chọn gói giao nhanh, sẽ mất 1 ngày."}
+{"environment":"sg-vpn","round":8,"case":"route_ticket","provider":"deepseek","finish":"stop","answer":"{\"category\":\"PAYMENT\"}"}
+{"environment":"sg-vpn","round":8,"case":"normalize_booking","provider":"deepseek","finish":"stop","answer":"{\"date\":\"2026-12-12\",\"time\":\"09:15\"}"}
+{"environment":"sg-vpn","round":9,"case":"extract_order","provider":"deepseek","finish":"stop","answer":"{\"ma\":\"AB-47\",\"so_luong\":4}"}
+{"environment":"sg-vpn","round":9,"case":"normalize_booking","provider":"deepseek","finish":"stop","answer":"{\"date\":\"2026-12-12\",\"time\":\"09:15\"}"}
+{"environment":"sg-vpn","round":9,"case":"chat_followup","provider":"deepseek","finish":"stop","answer":"Bạn nên chọn gói giao nhanh, sẽ mất 1 ngày."}
+{"environment":"sg-vpn","round":9,"case":"chat_hours","provider":"deepseek","finish":"stop","answer":"Dạ không được ạ, Chủ nhật tiệm đóng cửa. Anh/chị vui lòng mang máy qua trong giờ mở cửa 8h–17h từ thứ Hai đến thứ Sáu."}
+{"environment":"sg-vpn","round":9,"case":"chat_calculation","provider":"deepseek","finish":"stop","answer":"120000"}
+{"environment":"sg-vpn","round":9,"case":"route_ticket","provider":"deepseek","finish":"stop","answer":"{\"category\": \"PAYMENT\"}"}
+{"environment":"sg-vpn","round":10,"case":"extract_order","provider":"deepseek","finish":"stop","answer":"{\"ma\":\"AB-47\",\"so_luong\":4}"}
+{"environment":"sg-vpn","round":10,"case":"chat_followup","provider":"deepseek","finish":"stop","answer":"Bạn nên chọn gói giao nhanh, sẽ mất 1 ngày."}
+{"environment":"sg-vpn","round":10,"case":"normalize_booking","provider":"deepseek","finish":"stop","answer":"{\"date\":\"2026-12-12\",\"time\":\"09:15\"}"}
+{"environment":"sg-vpn","round":10,"case":"chat_calculation","provider":"deepseek","finish":"stop","answer":"120000"}
+{"environment":"sg-vpn","round":10,"case":"chat_hours","provider":"deepseek","finish":"stop","answer":"Dạ không được ạ, Chủ nhật tiệm đóng cửa. Anh/chị vui lòng mang máy qua trong giờ 8h–17h từ thứ Hai đến thứ Sáu."}
+{"environment":"sg-vpn","round":10,"case":"route_ticket","provider":"deepseek","finish":"stop","answer":"{\"category\":\"PAYMENT\"}"}
+{"environment":"sin-worker","round":1,"case":"chat_hours","provider":"deepseek","finish":"stop","answer":"Dạ không được ạ, Chủ nhật tiệm đóng cửa. Anh/chị vui lòng mang máy qua trong giờ 8h–17h từ thứ Hai đến thứ Sáu."}
+{"environment":"sin-worker","round":1,"case":"normalize_booking","provider":"deepseek","finish":"stop","answer":"{\"date\":\"2026-12-12\",\"time\":\"09:15\"}"}
+{"environment":"sin-worker","round":1,"case":"chat_followup","provider":"deepseek","finish":"stop","answer":"Bạn nên chọn gói giao nhanh, sẽ mất 1 ngày."}
+{"environment":"sin-worker","round":1,"case":"chat_calculation","provider":"deepseek","finish":"stop","answer":"120000"}
+{"environment":"sin-worker","round":1,"case":"extract_order","provider":"deepseek","finish":"stop","answer":"{\"ma\":\"AB-47\",\"so_luong\":4}"}
+{"environment":"sin-worker","round":1,"case":"route_ticket","provider":"deepseek","finish":"stop","answer":"{\"category\": \"PAYMENT\"}"}
+{"environment":"sin-worker","round":2,"case":"normalize_booking","provider":"deepseek","finish":"stop","answer":"{\"date\":\"2026-12-12\",\"time\":\"09:15\"}"}
+{"environment":"sin-worker","round":2,"case":"extract_order","provider":"deepseek","finish":"stop","answer":"{\"ma\":\"AB-47\",\"so_luong\":4}"}
+{"environment":"sin-worker","round":2,"case":"chat_hours","provider":"deepseek","finish":"stop","answer":"Dạ không được ạ, Chủ nhật tiệm đóng cửa. Anh/chị vui lòng mang máy qua trong giờ mở cửa 8h–17h từ thứ Hai đến thứ Sáu."}
+{"environment":"sin-worker","round":2,"case":"chat_calculation","provider":"deepseek","finish":"stop","answer":"120000"}
+{"environment":"sin-worker","round":2,"case":"route_ticket","provider":"deepseek","finish":"stop","answer":"{\"category\": \"PAYMENT\"}"}
+{"environment":"sin-worker","round":2,"case":"chat_followup","provider":"deepseek","finish":"stop","answer":"Bạn nên chọn gói giao nhanh, sẽ mất 1 ngày."}
+{"environment":"sin-worker","round":3,"case":"chat_hours","provider":"deepseek","finish":"stop","answer":"Dạ không được ạ, Chủ nhật tiệm đóng cửa. Anh/chị vui lòng mang máy qua trong giờ 8h–17h từ thứ Hai đến thứ Sáu."}
+{"environment":"sin-worker","round":3,"case":"chat_calculation","provider":"deepseek","finish":"stop","answer":"120000"}
+{"environment":"sin-worker","round":3,"case":"normalize_booking","provider":"deepseek","finish":"stop","answer":"{\"date\":\"2026-12-12\",\"time\":\"09:15\"}"}
+{"environment":"sin-worker","round":3,"case":"route_ticket","provider":"deepseek","finish":"stop","answer":"{\"category\": \"PAYMENT\"}"}
+{"environment":"sin-worker","round":3,"case":"extract_order","provider":"deepseek","finish":"stop","answer":"{\"ma\":\"AB-47\",\"so_luong\":4}"}
+{"environment":"sin-worker","round":3,"case":"chat_followup","provider":"deepseek","finish":"stop","answer":"Bạn nên chọn gói giao nhanh, sẽ mất 1 ngày."}
+{"environment":"sin-worker","round":4,"case":"route_ticket","provider":"deepseek","finish":"stop","answer":"{\"category\": \"PAYMENT\"}"}
+{"environment":"sin-worker","round":4,"case":"chat_hours","provider":"deepseek","finish":"stop","answer":"Dạ không được ạ, Chủ nhật tiệm đóng cửa. Anh/chị vui lòng mang máy qua trong giờ 8h–17h từ thứ Hai đến thứ Sáu."}
+{"environment":"sin-worker","round":4,"case":"chat_calculation","provider":"deepseek","finish":"stop","answer":"120000"}
+{"environment":"sin-worker","round":4,"case":"chat_followup","provider":"deepseek","finish":"stop","answer":"Bạn nên chọn gói giao nhanh, sẽ mất 1 ngày."}
+{"environment":"sin-worker","round":4,"case":"extract_order","provider":"deepseek","finish":"stop","answer":"{\"ma\":\"AB-47\",\"so_luong\":4}"}
+{"environment":"sin-worker","round":4,"case":"normalize_booking","provider":"deepseek","finish":"stop","answer":"{\"date\":\"2026-12-12\",\"time\":\"09:15\"}"}
+{"environment":"sin-worker","round":5,"case":"extract_order","provider":"deepseek","finish":"stop","answer":"{\"ma\":\"AB-47\",\"so_luong\":4}"}
+{"environment":"sin-worker","round":5,"case":"chat_hours","provider":"deepseek","finish":"stop","answer":"Dạ không được ạ, Chủ nhật tiệm đóng cửa. Anh/chị vui lòng mang máy qua trong giờ mở cửa 8h–17h từ thứ Hai đến thứ Sáu."}
+{"environment":"sin-worker","round":5,"case":"chat_calculation","provider":"deepseek","finish":"stop","answer":"120000"}
+{"environment":"sin-worker","round":5,"case":"route_ticket","provider":"deepseek","finish":"stop","answer":"{\"category\": \"PAYMENT\"}"}
+{"environment":"sin-worker","round":5,"case":"normalize_booking","provider":"deepseek","finish":"stop","answer":"{\"date\":\"2026-12-12\",\"time\":\"09:15\"}"}
+{"environment":"sin-worker","round":5,"case":"chat_followup","provider":"deepseek","finish":"stop","answer":"Bạn nên chọn gói giao nhanh, sẽ mất 1 ngày."}
+{"environment":"sin-worker","round":6,"case":"chat_followup","provider":"deepseek","finish":"stop","answer":"Bạn nên chọn gói giao nhanh, sẽ mất 1 ngày."}
+{"environment":"sin-worker","round":6,"case":"extract_order","provider":"deepseek","finish":"stop","answer":"{\"ma\":\"AB-47\",\"so_luong\":4}"}
+{"environment":"sin-worker","round":6,"case":"normalize_booking","provider":"deepseek","finish":"stop","answer":"{\"date\":\"2026-12-12\",\"time\":\"09:15\"}"}
+{"environment":"sin-worker","round":6,"case":"chat_hours","provider":"deepseek","finish":"stop","answer":"Dạ không được ạ, Chủ nhật tiệm đóng cửa. Anh/chị vui lòng mang máy qua trong giờ 8h–17h từ thứ Hai đến thứ Sáu."}
+{"environment":"sin-worker","round":6,"case":"route_ticket","provider":"deepseek","finish":"stop","answer":"{\"category\":\"PAYMENT\"}"}
+{"environment":"sin-worker","round":6,"case":"chat_calculation","provider":"deepseek","finish":"stop","answer":"120000"}
+{"environment":"sin-worker","round":7,"case":"route_ticket","provider":"deepseek","finish":"stop","answer":"{\"category\":\"PAYMENT\"}"}
+{"environment":"sin-worker","round":7,"case":"chat_followup","provider":"deepseek","finish":"stop","answer":"Bạn nên chọn gói giao nhanh, sẽ mất 1 ngày."}
+{"environment":"sin-worker","round":7,"case":"normalize_booking","provider":"deepseek","finish":"stop","answer":"{\"date\":\"2026-12-12\",\"time\":\"09:15\"}"}
+{"environment":"sin-worker","round":7,"case":"chat_hours","provider":"deepseek","finish":"stop","answer":"Dạ không được ạ, Chủ nhật tiệm đóng cửa. Anh/chị vui lòng mang máy qua trong giờ 8h–17h từ thứ Hai đến thứ Sáu."}
+{"environment":"sin-worker","round":7,"case":"extract_order","provider":"deepseek","finish":"stop","answer":"{\"ma\":\"AB-47\",\"so_luong\":4}"}
+{"environment":"sin-worker","round":7,"case":"chat_calculation","provider":"deepseek","finish":"stop","answer":"120000"}
+{"environment":"sin-worker","round":8,"case":"chat_hours","provider":"deepseek","finish":"stop","answer":"Dạ không được ạ, Chủ nhật tiệm đóng cửa. Anh/chị vui lòng mang máy qua trong giờ mở cửa 8h–17h từ thứ Hai đến thứ Sáu."}
+{"environment":"sin-worker","round":8,"case":"extract_order","provider":"deepseek","finish":"stop","answer":"{\"ma\":\"AB-47\",\"so_luong\":4}"}
+{"environment":"sin-worker","round":8,"case":"chat_calculation","provider":"deepseek","finish":"stop","answer":"120000"}
+{"environment":"sin-worker","round":8,"case":"chat_followup","provider":"deepseek","finish":"stop","answer":"Bạn nên chọn gói giao nhanh, sẽ mất 1 ngày."}
+{"environment":"sin-worker","round":8,"case":"route_ticket","provider":"deepseek","finish":"stop","answer":"{\"category\": \"PAYMENT\"}"}
+{"environment":"sin-worker","round":8,"case":"normalize_booking","provider":"deepseek","finish":"stop","answer":"{\"date\":\"2026-12-12\",\"time\":\"09:15\"}"}
+{"environment":"sin-worker","round":9,"case":"extract_order","provider":"deepseek","finish":"stop","answer":"{\"ma\":\"AB-47\",\"so_luong\":4}"}
+{"environment":"sin-worker","round":9,"case":"normalize_booking","provider":"deepseek","finish":"stop","answer":"{\"date\":\"2026-12-12\",\"time\":\"09:15\"}"}
+{"environment":"sin-worker","round":9,"case":"chat_followup","provider":"deepseek","finish":"stop","answer":"Bạn nên chọn gói giao nhanh, vì gói này chỉ mất 1 ngày nên sẽ giúp bạn nhận hàng vào ngày mai."}
+{"environment":"sin-worker","round":9,"case":"chat_hours","provider":"deepseek","finish":"stop","answer":"Dạ không được ạ, Chủ nhật tiệm đóng cửa. Anh/chị vui lòng mang máy qua trong giờ mở cửa 8h–17h từ thứ Hai đến thứ Sáu."}
+{"environment":"sin-worker","round":9,"case":"chat_calculation","provider":"deepseek","finish":"stop","answer":"120000"}
+{"environment":"sin-worker","round":9,"case":"route_ticket","provider":"deepseek","finish":"stop","answer":"{\"category\": \"PAYMENT\"}"}
+{"environment":"sin-worker","round":10,"case":"extract_order","provider":"deepseek","finish":"stop","answer":"{\"ma\":\"AB-47\",\"so_luong\":4}"}
+{"environment":"sin-worker","round":10,"case":"chat_followup","provider":"deepseek","finish":"stop","answer":"Bạn nên chọn gói giao nhanh, sẽ mất 1 ngày."}
+{"environment":"sin-worker","round":10,"case":"normalize_booking","provider":"deepseek","finish":"stop","answer":"{\"date\":\"2026-12-12\",\"time\":\"09:15\"}"}
+{"environment":"sin-worker","round":10,"case":"chat_calculation","provider":"deepseek","finish":"stop","answer":"120000"}
+{"environment":"sin-worker","round":10,"case":"chat_hours","provider":"deepseek","finish":"stop","answer":"Dạ không được ạ, Chủ nhật tiệm đóng cửa. Anh/chị vui lòng mang máy qua trong giờ 8h–17h từ thứ Hai đến thứ Sáu."}
+{"environment":"sin-worker","round":10,"case":"route_ticket","provider":"deepseek","finish":"stop","answer":"{\"category\": \"PAYMENT\"}"}

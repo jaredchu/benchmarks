@@ -6,7 +6,7 @@
 
 From this directory run `python3 -B replay.py` (Python 3.9+, standard library). No network or keys. Run `python3 -B -m unittest` for regression tests.
 
-The [CSV](measurements.csv) is a field-limited export of the three completed runs used for the article. One row per request, 60 per API per environment. Pair by `environment`, `round`, `case`, not by row position. `first_ms` measures the first non-whitespace visible content. `complete_ms` measures stream completion. `input_tokens` includes `cached_input_tokens`. Output and timing are reported by the respective API and measuring client. No response text, request identifiers, account data, IPs or credentials are included. The CSV can reproduce timings and estimated costs, not independently re-grade the original answers. Pilot attempts and a failed Worker run are not part of the published 360 calls. This is not a service availability estimate.
+The [CSV](measurements.csv) is a field-limited export of the three completed runs used for the article. One row per request, 60 per API per environment. Pair by `environment`, `round`, `case`, not by row position. `first_ms` measures the first non-whitespace visible content. `complete_ms` measures stream completion. `input_tokens` includes `cached_input_tokens`. Output and timing are reported by the respective API and measuring client. The CSV contains no response text, request identifiers, account data, IPs or credentials. The CSV can reproduce timings and estimated costs, not independently re-grade the original answers. Pilot attempts and a failed Worker run are not part of the published 360 calls. This is not a service availability estimate.
 
 | Environment | Clock starts at | Includes |
 | --- | --- | --- |
@@ -15,6 +15,16 @@ The [CSV](measurements.csv) is a field-limited export of the three completed run
 | `sin-worker` | Cloudflare Worker reporting SIN | Worker to API only, excluding client to Worker |
 
 Compare APIs within each environment. The two API names do not establish identical checkpoints. [Worker clock limitations](https://developers.cloudflare.com/workers/runtime-apis/performance/) apply. p50 is the median, p95 is the nearest rank `ceil(0.95*n)`. Display milliseconds rounded half up. Compare unrounded paired timings for wins, ties are not wins. USD estimates use the dated `RATES` snapshot in [benchmark.py](benchmark.py), not invoice amounts or current quotes. DeepSeek uses its off-peak estimate and the `VN:` model uses the promotional rate from the article.
+
+## Inspect and regrade the DeepSeek API answers
+
+[responses.jsonl](responses.jsonl) contains the 180 visible answers from the DeepSeek API, including calls through the SIN Worker. These are AI-generated responses to synthetic tasks. They may contain errors or omissions and are for reference only. The 180 FPT AI Factory answers are not published. Both providers remain in the timing and cost tables.
+
+Join each line to the CSV by `environment`, `round`, `case` **and** `provider` (`deepseek`). `answer` is the visible text as recorded by the client, not a corrected or reformatted answer. `finish` is the recorded finish reason. These are not raw streams. For example, `vn-fpt` describes a network route, not the provider.
+
+Run `python3 -B regrade.py` in this directory. It verifies the response snapshot, checks one answer per DeepSeek API measurement and applies the original [six task checks](benchmark.py) to completed answers. Expected: **180/180**. This checks the published rule, not the quality of every possible answer. To try other grading rules, change the check in a local copy rather than editing the archive.
+
+See the [data notice](../DATA-LICENSE.md) for the separate scope of the answer file.
 
 ## Run a new measurement (optional, billable)
 
