@@ -2,6 +2,8 @@
 
 How many answers can an application use within two seconds? These are paired observations of two API services, not rankings of the underlying weights or claims about where inference ran.
 
+[Visible responses](responses.jsonl) · [Read and regrade offline](../README.md#vai-comparisons-december-2026) · [Response terms](../DATA-LICENSE.md#model-responses)
+
 ## Replay without keys
 
 From this directory, with Python 3.9+ and the standard library:
@@ -27,7 +29,7 @@ Each column uses **480 attempts**, including missing visible text and capped com
 
 - [measurements.csv](measurements.csv): all 1,248 main calls, ordered by one-based `pair`, then actual call order. `task` and one-based `rep` identify a repeat. `provider` is V or F. `ms` is elapsed time through stream completion, `ttft_ms` the time to first non-whitespace content (blank if absent). `input` includes `cached` tokens. `output` is provider-reported even for empty responses.
 - `result`: `ok`, `mismatch` (plain answer), `value_or_schema` (parsed JSON differs), `empty` (stop without visible content), `cap` (length finish), or `unscored` (writing). The grader also supports `invalid_json`; none occurred here. Normalization is NFC and outer whitespace removal. JSON comparisons ignore object key order but reject duplicate keys and distinguish integers, floats and booleans. The six legacy tasks also use their original keyword or amount checks.
-- [votes.csv](votes.csv): randomized ballot number, original measurement pair, service shown as A (the other is B), `identical` after trimming outer whitespace, and two raw **choice labels** A/B/H (tie)/X (neither). The mapping is revealed for counting; no private judge transcripts or answer text are included.
+- [votes.csv](votes.csv): randomized ballot number, original measurement pair, service shown as A (the other is B), `identical` after trimming outer whitespace, and two raw **choice labels** A/B/H (tie)/X (neither). The mapping is revealed for counting; the CSV contains neither private judge transcripts nor response text.
 
 You can recompute the tables from recorded labels, timings, usage and votes. You cannot re-grade historical responses, audit the SSE frames or reproduce the judges' preferences from these CSVs. The prompt generator and `grade()` let you examine the expected answers and grade new ones. Treat synthetic strings as data, not executable code.
 

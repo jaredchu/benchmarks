@@ -1,0 +1,1124 @@
+{"pair":1,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 58,\n  \"hoi\": \"\"\n}"}
+{"pair":1,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":58,\"hoi\":\"A\"}"}
+{"pair":2,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":31,\"hoi\":\"\"}"}
+{"pair":2,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 31,\n  \"hoi\": \"\"\n}"}
+{"pair":3,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 32,\n  \"hoi\": \"\"\n}"}
+{"pair":3,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":32,\"hoi\":\"\"}"}
+{"pair":4,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":65,\"hoi\":\"\"}"}
+{"pair":4,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":65,\"hoi\":\"\"}"}
+{"pair":5,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":65,\"hoi\":\"\"}"}
+{"pair":5,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":65,\"hoi\":\"\"}"}
+{"pair":6,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":58,\"hoi\":\"A\"}"}
+{"pair":6,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 58, \"hoi\": \"\"}"}
+{"pair":7,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"H\",\n  \"nguon\": 65,\n  \"hoi\": \"C\"\n}"}
+{"pair":7,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":65,\"hoi\":\"C\"}"}
+{"pair":8,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":43,\"hoi\":\"\"}"}
+{"pair":8,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":43,\"hoi\":\"\"}"}
+{"pair":9,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 30,\n  \"hoi\": \"\"\n}"}
+{"pair":9,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":30,\"hoi\":\"\"}"}
+{"pair":10,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":30,\"hoi\":\"\"}"}
+{"pair":10,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 30,\n  \"hoi\": \"\"\n}"}
+{"pair":11,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 30,\n  \"hoi\": \"\"\n}"}
+{"pair":11,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":30,\"hoi\":\"\"}"}
+{"pair":12,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":31,\"hoi\":\"\"}"}
+{"pair":12,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 31,\n  \"hoi\": \"\"\n}"}
+{"pair":13,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 43, \"hoi\": \"\"}"}
+{"pair":13,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":43,\"hoi\":\"\"}"}
+{"pair":14,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":31,\"hoi\":\"C\"}"}
+{"pair":14,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 31,\n  \"hoi\": \"\"\n}"}
+{"pair":15,"provider":"V","finish":"stop","answer":"\n{\"k\":\"H\",\"nguon\":58,\"hoi\":\"C\"}"}
+{"pair":15,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":58,\"hoi\":\"A\"}"}
+{"pair":16,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":32,\"hoi\":\"\"}"}
+{"pair":16,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 32,\n  \"hoi\": \"\"\n}"}
+{"pair":17,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 43, \"hoi\": \"\"}"}
+{"pair":17,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":43,\"hoi\":\"A\"}"}
+{"pair":18,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":32,\"hoi\":\"\"}"}
+{"pair":18,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 32,\n  \"hoi\": \"\"\n}"}
+{"pair":19,"provider":"F","finish":"stop","answer":"{\"k\":\"X\",\"nguon\":0,\"hoi\":\"\"}"}
+{"pair":19,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":83,\"hoi\":\"\"}"}
+{"pair":20,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"H\",\n  \"nguon\": 72,\n  \"hoi\": \"C\"\n}"}
+{"pair":20,"provider":"F","finish":"stop","answer":"{\"k\":\"X\",\"nguon\":0,\"hoi\":\"\"}"}
+{"pair":21,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":71,\"hoi\":\"\"}"}
+{"pair":21,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 71,\n  \"hoi\": \"\"\n}"}
+{"pair":22,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"H\",\n  \"nguon\": 71,\n  \"hoi\": \"A\"\n}"}
+{"pair":22,"provider":"F","finish":"stop","answer":"{\"k\":\"X\",\"nguon\":0,\"hoi\":\"\"}"}
+{"pair":23,"provider":"F","finish":"stop","answer":"{\"k\":\"X\",\"nguon\":0,\"hoi\":\"\"}"}
+{"pair":23,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"H\",\n  \"nguon\": 63,\n  \"hoi\": \"C\"\n}"}
+{"pair":24,"provider":"V","finish":"stop","answer":"\n{\"k\": \"H\", \"nguon\": 72, \"hoi\": \"C\"}"}
+{"pair":24,"provider":"F","finish":"stop","answer":"{\"k\":\"X\",\"nguon\":0,\"hoi\":\"\"}"}
+{"pair":25,"provider":"F","finish":"stop","answer":"{\"k\":\"X\",\"nguon\":0,\"hoi\":\"\"}"}
+{"pair":25,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"H\",\n  \"nguon\": 63,\n  \"hoi\": \"C\"\n}"}
+{"pair":26,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":71,\"hoi\":\"\"}"}
+{"pair":26,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":71,\"hoi\":\"\"}"}
+{"pair":27,"provider":"F","finish":"stop","answer":"{\"k\":\"X\",\"nguon\":0,\"hoi\":\"\"}"}
+{"pair":27,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 71, \"hoi\": \"\"}"}
+{"pair":28,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"H\",\n  \"nguon\": 61,\n  \"hoi\": \"C\"\n}"}
+{"pair":28,"provider":"F","finish":"stop","answer":"{\"k\":\"X\",\"nguon\":0,\"hoi\":\"\"}"}
+{"pair":29,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":71,\"hoi\":\"\"}"}
+{"pair":29,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 71,\n  \"hoi\": \"\"\n}"}
+{"pair":30,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 71, \"hoi\": \"\"}"}
+{"pair":30,"provider":"F","finish":"stop","answer":"{\"k\":\"X\",\"nguon\":0,\"hoi\":\"\"}"}
+{"pair":31,"provider":"V","finish":"stop","answer":"\n{\"k\":\"S\",\"nguon\":13,\"hoi\":\"\"}"}
+{"pair":31,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":13,\"hoi\":\"A\"}"}
+{"pair":32,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":71,\"hoi\":\"B\"}"}
+{"pair":32,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":71,\"hoi\":\"\"}"}
+{"pair":33,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"S\",\n  \"nguon\": 13,\n  \"hoi\": \"\"\n}"}
+{"pair":33,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":13,\"hoi\":\"\"}"}
+{"pair":34,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":61,\"hoi\":\"\"}"}
+{"pair":34,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"H\",\n  \"nguon\": 61,\n  \"hoi\": \"C\"\n}"}
+{"pair":35,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 63,\n  \"hoi\": \"\"\n}"}
+{"pair":35,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":63,\"hoi\":\"C\"}"}
+{"pair":36,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":72,\"hoi\":\"C\"}"}
+{"pair":36,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 72,\n  \"hoi\": \"\"\n}"}
+{"pair":37,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 72,\n  \"hoi\": \"\"\n}"}
+{"pair":37,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":72,\"hoi\":\"\"}"}
+{"pair":38,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":71,\"hoi\":\"B\"}"}
+{"pair":38,"provider":"V","finish":"stop","answer":"\n{\"k\": \"H\", \"nguon\": 71, \"hoi\": \"B\"}"}
+{"pair":39,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 72,\n  \"hoi\": \"\"\n}"}
+{"pair":39,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":72,\"hoi\":\"\"}"}
+{"pair":40,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":61,\"hoi\":\"\"}"}
+{"pair":40,"provider":"V","finish":"stop","answer":"\n{\"k\":\"H\",\"nguon\":61,\"hoi\":\"C\"}"}
+{"pair":41,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"H\",\n  \"nguon\": 61,\n  \"hoi\": \"C\"\n}"}
+{"pair":41,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":61,\"hoi\":\"\"}"}
+{"pair":42,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":50,\"hoi\":\"A\"}"}
+{"pair":42,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 50,\n  \"hoi\": \"\"\n}"}
+{"pair":43,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 63,\n  \"hoi\": \"\"\n}"}
+{"pair":43,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":63,\"hoi\":\"\"}"}
+{"pair":44,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":13,\"hoi\":\"\"}"}
+{"pair":44,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 13,\n  \"hoi\": \"\"\n}"}
+{"pair":45,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":71,\"hoi\":\"\"}"}
+{"pair":45,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":71,\"hoi\":\"\"}"}
+{"pair":46,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":50,\"hoi\":\"A\"}"}
+{"pair":46,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":50,\"hoi\":\"\"}"}
+{"pair":47,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 50,\n  \"hoi\": \"\"\n}"}
+{"pair":47,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":50,\"hoi\":\"A\"}"}
+{"pair":48,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":63,\"hoi\":\"\"}"}
+{"pair":48,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 63,\n  \"hoi\": \"\"\n}"}
+{"pair":49,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":47,\"hoi\":\"\"}"}
+{"pair":49,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 47,\n  \"hoi\": \"\"\n}"}
+{"pair":50,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 89,\n  \"hoi\": \"\"\n}"}
+{"pair":50,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":89,\"hoi\":\"C\"}"}
+{"pair":51,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":54,\"hoi\":\"\"}"}
+{"pair":51,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 54,\n  \"hoi\": \"\"\n}"}
+{"pair":52,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"S\",\n  \"nguon\": 55,\n  \"hoi\": \"\"\n}"}
+{"pair":52,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":55,\"hoi\":\"\"}"}
+{"pair":53,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":54,\"hoi\":\"B\"}"}
+{"pair":53,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":54,\"hoi\":\"\"}"}
+{"pair":54,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 89,\n  \"hoi\": \"\"\n}"}
+{"pair":54,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":89,\"hoi\":\"\"}"}
+{"pair":55,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":25,\"hoi\":\"A\"}"}
+{"pair":55,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":25,\"hoi\":\"\"}"}
+{"pair":56,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 96,\n  \"hoi\": \"\"\n}"}
+{"pair":56,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":96,\"hoi\":\"\"}"}
+{"pair":57,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":25,\"hoi\":\"\"}"}
+{"pair":57,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 25,\n  \"hoi\": \"\"\n}"}
+{"pair":58,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 96,\n  \"hoi\": \"\"\n}"}
+{"pair":58,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":96,\"hoi\":\"\"}"}
+{"pair":59,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":47,\"hoi\":\"\"}"}
+{"pair":59,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 47,\n  \"hoi\": \"\"\n}"}
+{"pair":60,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 25,\n  \"hoi\": \"\"\n}"}
+{"pair":60,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":25,\"hoi\":\"\"}"}
+{"pair":61,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":54,\"hoi\":\"B\"}"}
+{"pair":61,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":54,\"hoi\":\"\"}"}
+{"pair":62,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 89,\n  \"hoi\": \"\"\n}"}
+{"pair":62,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":89,\"hoi\":\"C\"}"}
+{"pair":63,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":96,\"hoi\":\"A\"}"}
+{"pair":63,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 96,\n  \"hoi\": \"\"\n}"}
+{"pair":64,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"S\",\n  \"nguon\": 55,\n  \"hoi\": \"\"\n}"}
+{"pair":64,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":55,\"hoi\":\"B\"}"}
+{"pair":65,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":55,\"hoi\":\"\"}"}
+{"pair":65,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"S\",\n  \"nguon\": 55,\n  \"hoi\": \"\"\n}"}
+{"pair":66,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 47,\n  \"hoi\": \"\"\n}"}
+{"pair":66,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":47,\"hoi\":\"C\"}"}
+{"pair":67,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 89, \"hoi\": \"\"}"}
+{"pair":67,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":89,\"hoi\":\"\"}"}
+{"pair":68,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":89,\"hoi\":\"A\"}"}
+{"pair":68,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"H\",\n  \"nguon\": 89,\n  \"hoi\": \"A\"\n}"}
+{"pair":69,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 25,\n  \"hoi\": \"\"\n}"}
+{"pair":69,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":96,\"hoi\":\"A\"}"}
+{"pair":70,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":47,\"hoi\":\"\"}"}
+{"pair":70,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 37, \"hoi\": \"\"}"}
+{"pair":71,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 54,\n  \"hoi\": \"\"\n}"}
+{"pair":71,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":54,\"hoi\":\"B\"}"}
+{"pair":72,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":55,\"hoi\":\"\"}"}
+{"pair":72,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"S\",\n  \"nguon\": 55,\n  \"hoi\": \"\"\n}"}
+{"pair":73,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 54, \"hoi\": \"\"}"}
+{"pair":73,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":54,\"hoi\":\"B\"}"}
+{"pair":74,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":96,\"hoi\":\"A\"}"}
+{"pair":74,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 25,\n  \"hoi\": \"\"\n}"}
+{"pair":75,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 25,\n  \"hoi\": \"\"\n}"}
+{"pair":75,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":25,\"hoi\":\"\"}"}
+{"pair":76,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":25,\"hoi\":\"A\"}"}
+{"pair":76,"provider":"V","finish":"stop","answer":"\n{\"k\": \"H\", \"nguon\": 25, \"hoi\": \"A\"}"}
+{"pair":77,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 47,\n  \"hoi\": \"\"\n}"}
+{"pair":77,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":47,\"hoi\":\"\"}"}
+{"pair":78,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":55,\"hoi\":\"B\"}"}
+{"pair":78,"provider":"V","finish":"stop","answer":"\n{\"k\": \"H\", \"nguon\": 55, \"hoi\": \"B\"}"}
+{"pair":79,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"H\",\n  \"nguon\": 25,\n  \"hoi\": \"B\"\n}"}
+{"pair":79,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":47,\"hoi\":\"C\"}"}
+{"pair":80,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":54,\"hoi\":\"B\"}"}
+{"pair":80,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 54,\n  \"hoi\": \"\"\n}"}
+{"pair":81,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"H\",\n  \"nguon\": 89,\n  \"hoi\": \"A\"\n}"}
+{"pair":81,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":89,\"hoi\":\"C\"}"}
+{"pair":82,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":55,\"hoi\":\"\"}"}
+{"pair":82,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"S\",\n  \"nguon\": 55,\n  \"hoi\": \"\"\n}"}
+{"pair":83,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 25,\n  \"hoi\": \"\"\n}"}
+{"pair":83,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":96,\"hoi\":\"\"}"}
+{"pair":84,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":25,\"hoi\":\"\"}"}
+{"pair":84,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 25, \"hoi\": \"\"}"}
+{"pair":85,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":65,\"hoi\":\"C\"}"}
+{"pair":85,"provider":"V","finish":"stop","answer":"\n{\"k\":\"H\",\"nguon\":65,\"hoi\":\"C\"}"}
+{"pair":86,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":31,\"hoi\":\"\"}"}
+{"pair":86,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":31,\"hoi\":\"C\"}"}
+{"pair":87,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":65,\"hoi\":\"C\"}"}
+{"pair":87,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":65,\"hoi\":\"\"}\n{\"k\":\"D\",\"nguon\":65,\"hoi\":\"\"}"}
+{"pair":88,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 43, \"hoi\": \"\"}"}
+{"pair":88,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":43,\"hoi\":\"\"}"}
+{"pair":89,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":32,\"hoi\":\"\"}"}
+{"pair":89,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 32, \"hoi\": \"\"}"}
+{"pair":90,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 30,\n  \"hoi\": \"\"\n}"}
+{"pair":90,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":30,\"hoi\":\"\"}"}
+{"pair":91,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":30,\"hoi\":\"\"}"}
+{"pair":91,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 30,\n  \"hoi\": \"\"\n}"}
+{"pair":92,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 32, \"hoi\": \"\"}"}
+{"pair":92,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":32,\"hoi\":\"\"}"}
+{"pair":93,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":58,\"hoi\":\"A\"}"}
+{"pair":93,"provider":"V","finish":"stop","answer":"\n{\"k\":\"S\",\"nguon\":58,\"hoi\":\"\"}"}
+{"pair":94,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 31,\n  \"hoi\": \"\"\n}"}
+{"pair":94,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":31,\"hoi\":\"\"}"}
+{"pair":95,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":43,\"hoi\":\"\"}"}
+{"pair":95,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":43,\"hoi\":\"\"}"}
+{"pair":96,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 32, \"hoi\": \"\"}"}
+{"pair":96,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":32,\"hoi\":\"\"}"}
+{"pair":97,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":58,\"hoi\":\"A\"}"}
+{"pair":97,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 58, \"hoi\": \"\"}"}
+{"pair":98,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":65,\"hoi\":\"\"}"}
+{"pair":98,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":65,\"hoi\":\"C\"}"}
+{"pair":99,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":30,\"hoi\":\"\"}"}
+{"pair":99,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 30,\n  \"hoi\": \"\"\n}"}
+{"pair":100,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 58, \"hoi\": \"\"}"}
+{"pair":100,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":58,\"hoi\":\"A\"}"}
+{"pair":101,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":43,\"hoi\":\"\"}"}
+{"pair":101,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 43, \"hoi\": \"\"}"}
+{"pair":102,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 31,\n  \"hoi\": \"\"\n}"}
+{"pair":102,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":31,\"hoi\":\"\"}"}
+{"pair":103,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 47,\n  \"hoi\": \"\"\n}"}
+{"pair":103,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":47,\"hoi\":\"A\"}"}
+{"pair":104,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":96,\"hoi\":\"B\"}"}
+{"pair":104,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 25,\n  \"hoi\": \"\"\n}"}
+{"pair":105,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 47,\n  \"hoi\": \"\"\n}"}
+{"pair":105,"provider":"F","finish":"stop","answer":"{\"k\":\"X\",\"nguon\":0,\"hoi\":\"\"}"}
+{"pair":106,"provider":"F","finish":"stop","answer":"{\"k\":\"X\",\"nguon\":0,\"hoi\":\"\"}"}
+{"pair":106,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"H\",\n  \"nguon\": 85,\n  \"hoi\": \"A\"\n}"}
+{"pair":107,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"H\",\n  \"nguon\": 25,\n  \"hoi\": \"A\"\n}"}
+{"pair":107,"provider":"F","finish":"stop","answer":"{\"k\":\"X\",\"nguon\":0,\"hoi\":\"\"}"}
+{"pair":108,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":47,\"hoi\":\"\"}"}
+{"pair":108,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 47,\n  \"hoi\": \"\"\n}"}
+{"pair":109,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 96, \"hoi\": \"\"}"}
+{"pair":109,"provider":"F","finish":"stop","answer":"{\"k\":\"X\",\"nguon\":0,\"hoi\":\"\"}"}
+{"pair":110,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":85,\"hoi\":\"A\"}"}
+{"pair":110,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"H\",\n  \"nguon\": 85,\n  \"hoi\": \"A\"\n}"}
+{"pair":111,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 47,\n  \"hoi\": \"\"\n}"}
+{"pair":111,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":47,\"hoi\":\"A\"}"}
+{"pair":112,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":25,\"hoi\":\"B\"}"}
+{"pair":112,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 96,\n  \"hoi\": \"\"\n}"}
+{"pair":113,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"H\",\n  \"nguon\": 25,\n  \"hoi\": \"A\"\n}"}
+{"pair":113,"provider":"F","finish":"stop","answer":"{\"k\":\"X\",\"nguon\":0,\"hoi\":\"\"}"}
+{"pair":114,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":47,\"hoi\":\"\"}"}
+{"pair":114,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 54,\n  \"hoi\": \"\"\n}"}
+{"pair":115,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":40,\"hoi\":\"B\"}"}
+{"pair":115,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":40,\"hoi\":\"\"}"}
+{"pair":116,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 78, \"hoi\": \"\"}"}
+{"pair":116,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":78,\"hoi\":\"\"}"}
+{"pair":117,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":92,\"hoi\":\"A\"}"}
+{"pair":117,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":92,\"hoi\":\"\"}"}
+{"pair":118,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 40, \"hoi\": \"\"}"}
+{"pair":118,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":40,\"hoi\":\"\"}"}
+{"pair":119,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":64,\"hoi\":\"\"}"}
+{"pair":119,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":64,\"hoi\":\"\"}"}
+{"pair":120,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 49,\n  \"hoi\": \"\"\n}"}
+{"pair":120,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":49,\"hoi\":\"\"}"}
+{"pair":121,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":48,\"hoi\":\"\"}"}
+{"pair":121,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 48,\n  \"hoi\": \"\"\n}"}
+{"pair":122,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":40,\"hoi\":\"\"}"}
+{"pair":122,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":40,\"hoi\":\"\"}"}
+{"pair":123,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":64,\"hoi\":\"\"}"}
+{"pair":123,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":64,\"hoi\":\"\"}"}
+{"pair":124,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 48,\n  \"hoi\": \"\"\n}"}
+{"pair":124,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":48,\"hoi\":\"A\"}"}
+{"pair":125,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":49,\"hoi\":\"\"}"}
+{"pair":125,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 48,\n  \"hoi\": \"\"\n}"}
+{"pair":126,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 48,\n  \"hoi\": \"\"\n}"}
+{"pair":126,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":48,\"hoi\":\"A\"}"}
+{"pair":127,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":49,\"hoi\":\"\"}"}
+{"pair":127,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 49,\n  \"hoi\": \"\"\n}"}
+{"pair":128,"provider":"V","finish":"stop","answer":"\n{\"k\": \"S\", \"nguon\": 78, \"hoi\": \"\"}"}
+{"pair":128,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":78,\"hoi\":\"\"}"}
+{"pair":129,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":78,\"hoi\":\"\"}"}
+{"pair":129,"provider":"V","finish":"stop","answer":"\n{\"k\":\"H\",\"nguon\":78,\"hoi\":\"B\"}"}
+{"pair":130,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":92,\"hoi\":\"\"}"}
+{"pair":130,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":92,\"hoi\":\"\"}"}
+{"pair":131,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":64,\"hoi\":\"\"}"}
+{"pair":131,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 64,\n  \"hoi\": \"\"\n}"}
+{"pair":132,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":92,\"hoi\":\"\"}"}
+{"pair":132,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":92,\"hoi\":\"\"}"}
+{"pair":133,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 32, \"hoi\": \"\"}"}
+{"pair":133,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":32,\"hoi\":\"\"}"}
+{"pair":134,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":58,\"hoi\":\"A\"}"}
+{"pair":134,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 58, \"hoi\": \"\"}"}
+{"pair":135,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":65,\"hoi\":\"\"}"}
+{"pair":135,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":65,\"hoi\":\"C\"}"}
+{"pair":136,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":43,\"hoi\":\"\"}"}
+{"pair":136,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 43, \"hoi\": \"\"}"}
+{"pair":137,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":31,\"hoi\":\"\"}"}
+{"pair":137,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":31,\"hoi\":\"\"}"}
+{"pair":138,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":31,\"hoi\":\"\"}"}
+{"pair":138,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":31,\"hoi\":\"\"}"}
+{"pair":139,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 30,\n  \"hoi\": \"\"\n}"}
+{"pair":139,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":30,\"hoi\":\"\"}"}
+{"pair":140,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":58,\"hoi\":\"A\"}"}
+{"pair":140,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 58, \"hoi\": \"\"}"}
+{"pair":141,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 65, \"hoi\": \"\"}"}
+{"pair":141,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":65,\"hoi\":\"C\"}"}
+{"pair":142,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":32,\"hoi\":\"\"}"}
+{"pair":142,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 32, \"hoi\": \"\"}"}
+{"pair":143,"provider":"V","finish":"stop","answer":"\n{\"k\": \"H\", \"nguon\": 65, \"hoi\": \"C\"}"}
+{"pair":143,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":65,\"hoi\":\"C\"}"}
+{"pair":144,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":58,\"hoi\":\"A\"}"}
+{"pair":144,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 58, \"hoi\": \"\"}"}
+{"pair":145,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":31,\"hoi\":\"\"}"}
+{"pair":145,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":31,\"hoi\":\"C\"}"}
+{"pair":146,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":30,\"hoi\":\"\"}"}
+{"pair":146,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 30, \"hoi\": \"\"}"}
+{"pair":147,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 30,\n  \"hoi\": \"\"\n}"}
+{"pair":147,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":30,\"hoi\":\"\"}"}
+{"pair":148,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":32,\"hoi\":\"\"}"}
+{"pair":148,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 32, \"hoi\": \"\"}"}
+{"pair":149,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 43, \"hoi\": \"\"}"}
+{"pair":149,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":43,\"hoi\":\"\"}"}
+{"pair":150,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":43,\"hoi\":\"\"}"}
+{"pair":150,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 43, \"hoi\": \"\"}"}
+{"pair":151,"provider":"F","finish":"stop","answer":"{\"k\":\"X\",\"nguon\":0,\"hoi\":\"\"}"}
+{"pair":151,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":40,\"hoi\":\"\"}"}
+{"pair":152,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"H\",\n  \"nguon\": 24,\n  \"hoi\": \"B\"\n}"}
+{"pair":152,"provider":"F","finish":"stop","answer":"{\"k\":\"X\",\"nguon\":0,\"hoi\":\"\"}"}
+{"pair":153,"provider":"F","finish":"stop","answer":"{\"k\":\"X\",\"nguon\":0,\"hoi\":\"\"}"}
+{"pair":153,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":49,\"hoi\":\"\"}"}
+{"pair":154,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 40,\n  \"hoi\": \"\"\n}"}
+{"pair":154,"provider":"F","finish":"stop","answer":"{\"k\":\"X\",\"nguon\":0,\"hoi\":\"\"}"}
+{"pair":155,"provider":"F","finish":"stop","answer":"{\"k\":\"X\",\"nguon\":0,\"hoi\":\"\"}"}
+{"pair":155,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 40,\n  \"hoi\": \"\"\n}"}
+{"pair":156,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":24,\"hoi\":\"\"}"}
+{"pair":156,"provider":"F","finish":"stop","answer":"{\"k\":\"X\",\"nguon\":0,\"hoi\":\"\"}"}
+{"pair":157,"provider":"F","finish":"stop","answer":"{\"k\":\"X\",\"nguon\":0,\"hoi\":\"\"}"}
+{"pair":157,"provider":"V","finish":"stop","answer":"\n{\"k\":\"H\",\"nguon\":48,\"hoi\":\"B\"}"}
+{"pair":158,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":49,\"hoi\":\"\"}"}
+{"pair":158,"provider":"F","finish":"stop","answer":"{\"k\":\"X\",\"nguon\":0,\"hoi\":\"\"}"}
+{"pair":159,"provider":"F","finish":"stop","answer":"{\"k\":\"X\",\"nguon\":0,\"hoi\":\"\"}"}
+{"pair":159,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":24,\"hoi\":\"\"}"}
+{"pair":160,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":49,\"hoi\":\"\"}"}
+{"pair":160,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":24,\"hoi\":\"\"}"}
+{"pair":161,"provider":"F","finish":"stop","answer":"{\"k\":\"X\",\"nguon\":0,\"hoi\":\"\"}"}
+{"pair":161,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":24,\"hoi\":\"\"}"}
+{"pair":162,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":24,\"hoi\":\"\"}"}
+{"pair":162,"provider":"F","finish":"stop","answer":"{\"k\":\"X\",\"nguon\":0,\"hoi\":\"\"}"}
+{"pair":163,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 30, \"hoi\": \"\"}"}
+{"pair":163,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":0,\"hoi\":\"A\"}"}
+{"pair":164,"provider":"F","finish":"stop","answer":"{\"k\":\"X\",\"nguon\":0,\"hoi\":\"\"}"}
+{"pair":164,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 30, \"hoi\": \"\"}"}
+{"pair":165,"provider":"V","finish":"stop","answer":"\n{\"k\": \"H\", \"nguon\": 30, \"hoi\": \"A\"}"}
+{"pair":165,"provider":"F","finish":"stop","answer":"{\"k\":\"X\",\"nguon\":0,\"hoi\":\"\"}"}
+{"pair":166,"provider":"F","finish":"stop","answer":"{\"k\":\"X\",\"nguon\":0,\"hoi\":\"\"}"}
+{"pair":166,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":31,\"hoi\":\"\"}"}
+{"pair":167,"provider":"V","finish":"stop","answer":"\n{\"k\": \"H\", \"nguon\": 31, \"hoi\": \"C\"}"}
+{"pair":167,"provider":"F","finish":"stop","answer":"{\"k\":\"X\",\"nguon\":0,\"hoi\":\"\"}"}
+{"pair":168,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":0,\"hoi\":\"A\"}"}
+{"pair":168,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 30, \"hoi\": \"\"}"}
+{"pair":169,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":0,\"hoi\":\"\"}"}
+{"pair":169,"provider":"F","finish":"stop","answer":"{\"k\":\"X\",\"nguon\":0,\"hoi\":\"\"}"}
+{"pair":170,"provider":"F","finish":"stop","answer":"{\"k\":\"X\",\"nguon\":0,\"hoi\":\"\"}"}
+{"pair":170,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 31, \"hoi\": \"\"}"}
+{"pair":171,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":0,\"hoi\":\"\"}"}
+{"pair":171,"provider":"F","finish":"stop","answer":"{\"k\":\"X\",\"nguon\":0,\"hoi\":\"\"}"}
+{"pair":172,"provider":"F","finish":"stop","answer":"{\"k\":\"X\",\"nguon\":0,\"hoi\":\"\"}"}
+{"pair":172,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":31,\"hoi\":\"\"}"}
+{"pair":173,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 30,\n  \"hoi\": \"\"\n}"}
+{"pair":173,"provider":"F","finish":"stop","answer":"{\"k\":\"X\",\"nguon\":0,\"hoi\":\"\"}"}
+{"pair":174,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":0,\"hoi\":\"C\"}"}
+{"pair":174,"provider":"V","finish":"stop","answer":"\n{\"k\":\"H\",\"nguon\":30,\"hoi\":\"A\"}"}
+{"pair":175,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":61,\"hoi\":\"\"}"}
+{"pair":175,"provider":"V","finish":"stop","answer":"\n{\"k\":\"H\",\"nguon\":61,\"hoi\":\"C\"}"}
+{"pair":176,"provider":"V","finish":"stop","answer":"\n{\"k\": \"H\", \"nguon\": 61, \"hoi\": \"C\"}"}
+{"pair":176,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":61,\"hoi\":\"A\"}"}
+{"pair":177,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":61,\"hoi\":\"\"}"}
+{"pair":177,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"H\",\n  \"nguon\": 61,\n  \"hoi\": \"C\"\n}"}
+{"pair":178,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 13, \"hoi\": \"\"}"}
+{"pair":178,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":13,\"hoi\":\"\"}"}
+{"pair":179,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":63,\"hoi\":\"C\"}"}
+{"pair":179,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 63,\n  \"hoi\": \"\"\n}"}
+{"pair":180,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 50, \"hoi\": \"\"}"}
+{"pair":180,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":50,\"hoi\":\"\"}"}
+{"pair":181,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":72,\"hoi\":\"C\"}"}
+{"pair":181,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 72,\n  \"hoi\": \"\"\n}"}
+{"pair":182,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 50, \"hoi\": \"\"}"}
+{"pair":182,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":50,\"hoi\":\"\"}"}
+{"pair":183,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":13,\"hoi\":\"A\"}"}
+{"pair":183,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 13, \"hoi\": \"\"}"}
+{"pair":184,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 63,\n  \"hoi\": \"\"\n}"}
+{"pair":184,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":63,\"hoi\":\"\"}"}
+{"pair":185,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":13,\"hoi\":\"\"}"}
+{"pair":185,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 13, \"hoi\": \"\"}"}
+{"pair":186,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 63,\n  \"hoi\": \"\"\n}"}
+{"pair":186,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":63,\"hoi\":\"C\"}"}
+{"pair":187,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":71,\"hoi\":\"B\"}"}
+{"pair":187,"provider":"V","finish":"stop","answer":"\n{\"k\": \"H\", \"nguon\": 71, \"hoi\": \"B\"}"}
+{"pair":188,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 72, \"hoi\": \"\"}"}
+{"pair":188,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":72,\"hoi\":\"\"}"}
+{"pair":189,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":71,\"hoi\":\"B\"}"}
+{"pair":189,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 71, \"hoi\": \"\"}"}
+{"pair":190,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 72,\n  \"hoi\": \"\"\n}"}
+{"pair":190,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":72,\"hoi\":\"C\"}"}
+{"pair":191,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":71,\"hoi\":\"B\"}"}
+{"pair":191,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 71, \"hoi\": \"\"}"}
+{"pair":192,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 50, \"hoi\": \"\"}"}
+{"pair":192,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":50,\"hoi\":\"\"}"}
+{"pair":193,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"H\",\n  \"nguon\": 49,\n  \"hoi\": \"C\"\n}"}
+{"pair":193,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":49,\"hoi\":\"C\"}"}
+{"pair":194,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":64,\"hoi\":\"\"}"}
+{"pair":194,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":64,\"hoi\":\"\"}"}
+{"pair":195,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 92,\n  \"hoi\": \"\"\n}"}
+{"pair":195,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":92,\"hoi\":\"A\"}"}
+{"pair":196,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":48,\"hoi\":\"A\"}"}
+{"pair":196,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 48,\n  \"hoi\": \"\"\n}"}
+{"pair":197,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 64,\n  \"hoi\": \"\"\n}"}
+{"pair":197,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":64,\"hoi\":\"\"}"}
+{"pair":198,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":48,\"hoi\":\"A\"}"}
+{"pair":198,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 48,\n  \"hoi\": \"\"\n}"}
+{"pair":199,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 78,\n  \"hoi\": \"\"\n}"}
+{"pair":199,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":78,\"hoi\":\"\"}"}
+{"pair":200,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":48,\"hoi\":\"\"}"}
+{"pair":200,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 48,\n  \"hoi\": \"\"\n}"}
+{"pair":201,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":40,\"hoi\":\"\"}"}
+{"pair":201,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":40,\"hoi\":\"\"}"}
+{"pair":202,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":40,\"hoi\":\"\"}"}
+{"pair":202,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":40,\"hoi\":\"\"}"}
+{"pair":203,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"S\",\n  \"nguon\": 78,\n  \"hoi\": \"\"\n}"}
+{"pair":203,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":78,\"hoi\":\"\"}"}
+{"pair":204,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":40,\"hoi\":\"B\"}"}
+{"pair":204,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":40,\"hoi\":\"\"}"}
+{"pair":205,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 64, \"hoi\": \"\"}"}
+{"pair":205,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":64,\"hoi\":\"\"}"}
+{"pair":206,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":78,\"hoi\":\"\"}"}
+{"pair":206,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"H\",\n  \"nguon\": 78,\n  \"hoi\": \"B\"\n}"}
+{"pair":207,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 49,\n  \"hoi\": \"\"\n}"}
+{"pair":207,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":49,\"hoi\":\"B\"}"}
+{"pair":208,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":49,\"hoi\":\"\"}"}
+{"pair":208,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 49,\n  \"hoi\": \"\"\n}"}
+{"pair":209,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 92,\n  \"hoi\": \"\"\n}"}
+{"pair":209,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":92,\"hoi\":\"\"}"}
+{"pair":210,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":92,\"hoi\":\"\"}"}
+{"pair":210,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"S\",\n  \"nguon\": 92,\n  \"hoi\": \"\"\n}"}
+{"pair":211,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":78,\"hoi\":\"\"}"}
+{"pair":211,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"S\",\n  \"nguon\": 78,\n  \"hoi\": \"\"\n}"}
+{"pair":212,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":64,\"hoi\":\"\"}"}
+{"pair":212,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":64,\"hoi\":\"\"}"}
+{"pair":213,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":78,\"hoi\":\"\"}"}
+{"pair":213,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 78,\n  \"hoi\": \"\"\n}"}
+{"pair":214,"provider":"V","finish":"stop","answer":"\n{\"k\":\"H\",\"nguon\":78,\"hoi\":\"B\"}"}
+{"pair":214,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":78,\"hoi\":\"\"}"}
+{"pair":215,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":92,\"hoi\":\"\"}"}
+{"pair":215,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 92,\n  \"hoi\": \"\"\n}"}
+{"pair":216,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 49,\n  \"hoi\": \"\"\n}"}
+{"pair":216,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":49,\"hoi\":\"C\"}"}
+{"pair":217,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":49,\"hoi\":\"C\"}"}
+{"pair":217,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 49,\n  \"hoi\": \"\"\n}"}
+{"pair":218,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 40, \"hoi\": \"\"}"}
+{"pair":218,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":40,\"hoi\":\"\"}"}
+{"pair":219,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":40,\"hoi\":\"\"}"}
+{"pair":219,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 40, \"hoi\": \"\"}"}
+{"pair":220,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 48,\n  \"hoi\": \"\"\n}"}
+{"pair":220,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":48,\"hoi\":\"A\"}"}
+{"pair":221,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":40,\"hoi\":\"B\"}"}
+{"pair":221,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 40, \"hoi\": \"\"}"}
+{"pair":222,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 49,\n  \"hoi\": \"\"\n}"}
+{"pair":222,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":49,\"hoi\":\"\"}"}
+{"pair":223,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":64,\"hoi\":\"\"}"}
+{"pair":223,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":64,\"hoi\":\"\"}"}
+{"pair":224,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 48,\n  \"hoi\": \"\"\n}"}
+{"pair":224,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":48,\"hoi\":\"\"}"}
+{"pair":225,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":64,\"hoi\":\"\"}"}
+{"pair":225,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":64,\"hoi\":\"\"}"}
+{"pair":226,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":92,\"hoi\":\"\"}"}
+{"pair":226,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":92,\"hoi\":\"\"}"}
+{"pair":227,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":92,\"hoi\":\"A\"}"}
+{"pair":227,"provider":"V","finish":"stop","answer":"\n{\"k\":\"D\",\"nguon\":92,\"hoi\":\"\"}"}
+{"pair":228,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 48,\n  \"hoi\": \"\"\n}"}
+{"pair":228,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":48,\"hoi\":\"\"}"}
+{"pair":229,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 63,\n  \"hoi\": \"\"\n}"}
+{"pair":229,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":63,\"hoi\":\"\"}"}
+{"pair":230,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":63,\"hoi\":\"C\"}"}
+{"pair":230,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 63,\n  \"hoi\": \"\"\n}"}
+{"pair":231,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 50, \"hoi\": \"\"}"}
+{"pair":231,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":50,\"hoi\":\"\"}"}
+{"pair":232,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":72,\"hoi\":\"\"}"}
+{"pair":232,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 72,\n  \"hoi\": \"\"\n}"}
+{"pair":233,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"H\",\n  \"nguon\": 61,\n  \"hoi\": \"C\"\n}"}
+{"pair":233,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":61,\"hoi\":\"\"}"}
+{"pair":234,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":63,\"hoi\":\"C\"}"}
+{"pair":234,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 63, \"hoi\": \"\"}"}
+{"pair":235,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 50, \"hoi\": \"\"}"}
+{"pair":235,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":50,\"hoi\":\"\"}"}
+{"pair":236,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":72,\"hoi\":\"\"}"}
+{"pair":236,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 72,\n  \"hoi\": \"\"\n}"}
+{"pair":237,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 72,\n  \"hoi\": \"\"\n}"}
+{"pair":237,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":72,\"hoi\":\"C\"}"}
+{"pair":238,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":50,\"hoi\":\"\"}"}
+{"pair":238,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 50, \"hoi\": \"\"}"}
+{"pair":239,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 71,\n  \"hoi\": \"\"\n}"}
+{"pair":239,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":13,\"hoi\":\"\"}"}
+{"pair":240,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":71,\"hoi\":\"B\"}"}
+{"pair":240,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 71, \"hoi\": \"\"}"}
+{"pair":241,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"S\",\n  \"nguon\": 71,\n  \"hoi\": \"\"\n}"}
+{"pair":241,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":13,\"hoi\":\"A\"}"}
+{"pair":242,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":71,\"hoi\":\"B\"}"}
+{"pair":242,"provider":"V","finish":"stop","answer":"\n{\"k\": \"H\", \"nguon\": 71, \"hoi\": \"B\"}"}
+{"pair":243,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"H\",\n  \"nguon\": 61,\n  \"hoi\": \"C\"\n}"}
+{"pair":243,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":61,\"hoi\":\"\"}"}
+{"pair":244,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":71,\"hoi\":\"B\"}"}
+{"pair":244,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 71, \"hoi\": \"\"}"}
+{"pair":245,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"H\",\n  \"nguon\": 61,\n  \"hoi\": \"C\"\n}"}
+{"pair":245,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":61,\"hoi\":\"\"}"}
+{"pair":246,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":13,\"hoi\":\"A\"}"}
+{"pair":246,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 71,\n  \"hoi\": \"\"\n}"}
+{"pair":247,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":25,\"hoi\":\"\"}"}
+{"pair":247,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 25,\n  \"hoi\": \"\"\n}"}
+{"pair":248,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"H\",\n  \"nguon\": 25,\n  \"hoi\": \"C\"\n}"}
+{"pair":248,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":47,\"hoi\":\"C\"}"}
+{"pair":249,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":54,\"hoi\":\"B\"}"}
+{"pair":249,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 54,\n  \"hoi\": \"\"\n}"}
+{"pair":250,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 55, \"hoi\": \"\"}"}
+{"pair":250,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":55,\"hoi\":\"\"}"}
+{"pair":251,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":47,\"hoi\":\"\"}"}
+{"pair":251,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 25,\n  \"hoi\": \"\"\n}"}
+{"pair":252,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"H\",\n  \"nguon\": 89,\n  \"hoi\": \"A\"\n}"}
+{"pair":252,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":89,\"hoi\":\"A\"}"}
+{"pair":253,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":96,\"hoi\":\"A\"}"}
+{"pair":253,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 28,\n  \"hoi\": \"\"\n}"}
+{"pair":254,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 25,\n  \"hoi\": \"\"\n}"}
+{"pair":254,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":47,\"hoi\":\"\"}"}
+{"pair":255,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":25,\"hoi\":\"\"}"}
+{"pair":255,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 25,\n  \"hoi\": \"\"\n}"}
+{"pair":256,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 54, \"hoi\": \"\"}"}
+{"pair":256,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":54,\"hoi\":\"B\"}"}
+{"pair":257,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":89,\"hoi\":\"C\"}"}
+{"pair":257,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"H\",\n  \"nguon\": 89,\n  \"hoi\": \"A\"\n}"}
+{"pair":258,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 55, \"hoi\": \"\"}"}
+{"pair":258,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":55,\"hoi\":\"B\"}"}
+{"pair":259,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":55,\"hoi\":\"\"}"}
+{"pair":259,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 55, \"hoi\": \"\"}"}
+{"pair":260,"provider":"V","finish":"stop","answer":"\n{\"k\": \"D\", \"nguon\": 89, \"hoi\": \"\"}"}
+{"pair":260,"provider":"F","finish":"stop","answer":"{\"k\":\"S\",\"nguon\":89,\"hoi\":\"\"}"}
+{"pair":261,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":25,\"hoi\":\"A\"}"}
+{"pair":261,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"H\",\n  \"nguon\": 25,\n  \"hoi\": \"A\"\n}"}
+{"pair":262,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 28,\n  \"hoi\": \"\"\n}"}
+{"pair":262,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":96,\"hoi\":\"A\"}"}
+{"pair":263,"provider":"F","finish":"stop","answer":"{\"k\":\"D\",\"nguon\":54,\"hoi\":\"\"}"}
+{"pair":263,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 54,\n  \"hoi\": \"\"\n}"}
+{"pair":264,"provider":"V","finish":"stop","answer":"\n{\n  \"k\": \"D\",\n  \"nguon\": 28,\n  \"hoi\": \"\"\n}"}
+{"pair":264,"provider":"F","finish":"stop","answer":"{\"k\":\"H\",\"nguon\":96,\"hoi\":\"A\"}"}
+{"pair":265,"provider":"F","finish":"stop","answer":"3"}
+{"pair":265,"provider":"V","finish":"stop","answer":"3"}
+{"pair":266,"provider":"V","finish":"stop","answer":"1"}
+{"pair":266,"provider":"F","finish":"stop","answer":"1"}
+{"pair":267,"provider":"F","finish":"stop","answer":"1"}
+{"pair":267,"provider":"V","finish":"stop","answer":"1"}
+{"pair":268,"provider":"V","finish":"stop","answer":"4"}
+{"pair":268,"provider":"F","finish":"stop","answer":"1"}
+{"pair":269,"provider":"F","finish":"stop","answer":"3"}
+{"pair":269,"provider":"V","finish":"stop","answer":"3"}
+{"pair":270,"provider":"V","finish":"stop","answer":"2"}
+{"pair":270,"provider":"F","finish":"stop","answer":"2"}
+{"pair":271,"provider":"F","finish":"stop","answer":"3"}
+{"pair":271,"provider":"V","finish":"stop","answer":"3"}
+{"pair":272,"provider":"V","finish":"stop","answer":"3"}
+{"pair":272,"provider":"F","finish":"stop","answer":"2"}
+{"pair":273,"provider":"F","finish":"stop","answer":"1"}
+{"pair":273,"provider":"V","finish":"stop","answer":"2"}
+{"pair":274,"provider":"V","finish":"stop","answer":"1"}
+{"pair":274,"provider":"F","finish":"stop","answer":"1"}
+{"pair":275,"provider":"F","finish":"stop","answer":"1"}
+{"pair":275,"provider":"V","finish":"stop","answer":"1"}
+{"pair":276,"provider":"V","finish":"stop","answer":"3"}
+{"pair":276,"provider":"F","finish":"stop","answer":"3"}
+{"pair":277,"provider":"F","finish":"stop","answer":"1"}
+{"pair":277,"provider":"V","finish":"stop","answer":"1"}
+{"pair":278,"provider":"V","finish":"stop","answer":"3"}
+{"pair":278,"provider":"F","finish":"stop","answer":"1"}
+{"pair":279,"provider":"F","finish":"stop","answer":"1"}
+{"pair":279,"provider":"V","finish":"stop","answer":"1"}
+{"pair":280,"provider":"V","finish":"stop","answer":"2"}
+{"pair":280,"provider":"F","finish":"stop","answer":"2"}
+{"pair":281,"provider":"F","finish":"stop","answer":"2"}
+{"pair":281,"provider":"V","finish":"stop","answer":"2"}
+{"pair":282,"provider":"V","finish":"stop","answer":"1"}
+{"pair":282,"provider":"F","finish":"stop","answer":"1"}
+{"pair":283,"provider":"F","finish":"stop","answer":"1"}
+{"pair":283,"provider":"V","finish":"stop","answer":"1"}
+{"pair":284,"provider":"V","finish":"stop","answer":"1"}
+{"pair":284,"provider":"F","finish":"stop","answer":"2"}
+{"pair":285,"provider":"F","finish":"stop","answer":"2"}
+{"pair":285,"provider":"V","finish":"stop","answer":""}
+{"pair":286,"provider":"V","finish":"stop","answer":"3"}
+{"pair":286,"provider":"F","finish":"stop","answer":"3"}
+{"pair":287,"provider":"F","finish":"stop","answer":"1"}
+{"pair":287,"provider":"V","finish":"stop","answer":"1"}
+{"pair":288,"provider":"V","finish":"stop","answer":"1"}
+{"pair":288,"provider":"F","finish":"stop","answer":"1"}
+{"pair":289,"provider":"F","finish":"stop","answer":"1"}
+{"pair":289,"provider":"V","finish":"stop","answer":"1"}
+{"pair":290,"provider":"V","finish":"stop","answer":"3"}
+{"pair":290,"provider":"F","finish":"stop","answer":"3"}
+{"pair":291,"provider":"F","finish":"stop","answer":"4"}
+{"pair":291,"provider":"V","finish":"stop","answer":"4"}
+{"pair":292,"provider":"V","finish":"stop","answer":"2"}
+{"pair":292,"provider":"F","finish":"stop","answer":"2"}
+{"pair":293,"provider":"F","finish":"stop","answer":"1"}
+{"pair":293,"provider":"V","finish":"stop","answer":"1"}
+{"pair":294,"provider":"V","finish":"stop","answer":"2"}
+{"pair":294,"provider":"F","finish":"stop","answer":"2"}
+{"pair":295,"provider":"F","finish":"stop","answer":"4"}
+{"pair":295,"provider":"V","finish":"stop","answer":"4"}
+{"pair":296,"provider":"V","finish":"stop","answer":"2"}
+{"pair":296,"provider":"F","finish":"stop","answer":"2"}
+{"pair":297,"provider":"F","finish":"stop","answer":"4"}
+{"pair":297,"provider":"V","finish":"stop","answer":"4"}
+{"pair":298,"provider":"V","finish":"stop","answer":"2"}
+{"pair":298,"provider":"F","finish":"stop","answer":"2"}
+{"pair":299,"provider":"F","finish":"stop","answer":"3"}
+{"pair":299,"provider":"V","finish":"stop","answer":"3"}
+{"pair":300,"provider":"V","finish":"stop","answer":"4"}
+{"pair":300,"provider":"F","finish":"stop","answer":"4"}
+{"pair":301,"provider":"F","finish":"stop","answer":"1"}
+{"pair":301,"provider":"V","finish":"stop","answer":"1"}
+{"pair":302,"provider":"V","finish":"stop","answer":"3"}
+{"pair":302,"provider":"F","finish":"stop","answer":"3"}
+{"pair":303,"provider":"F","finish":"stop","answer":"1"}
+{"pair":303,"provider":"V","finish":"stop","answer":"1"}
+{"pair":304,"provider":"V","finish":"stop","answer":"4"}
+{"pair":304,"provider":"F","finish":"stop","answer":"4"}
+{"pair":305,"provider":"F","finish":"stop","answer":"2"}
+{"pair":305,"provider":"V","finish":"stop","answer":"4"}
+{"pair":306,"provider":"V","finish":"stop","answer":"3"}
+{"pair":306,"provider":"F","finish":"stop","answer":"3"}
+{"pair":307,"provider":"F","finish":"stop","answer":"1"}
+{"pair":307,"provider":"V","finish":"stop","answer":"3"}
+{"pair":308,"provider":"V","finish":"stop","answer":"2"}
+{"pair":308,"provider":"F","finish":"stop","answer":"2"}
+{"pair":309,"provider":"F","finish":"stop","answer":"2"}
+{"pair":309,"provider":"V","finish":"stop","answer":"3"}
+{"pair":310,"provider":"V","finish":"stop","answer":"3"}
+{"pair":310,"provider":"F","finish":"stop","answer":"3"}
+{"pair":311,"provider":"F","finish":"stop","answer":"4"}
+{"pair":311,"provider":"V","finish":"stop","answer":"4"}
+{"pair":312,"provider":"V","finish":"stop","answer":"2"}
+{"pair":312,"provider":"F","finish":"stop","answer":"1"}
+{"pair":313,"provider":"F","finish":"stop","answer":"2"}
+{"pair":313,"provider":"V","finish":"stop","answer":"2"}
+{"pair":314,"provider":"V","finish":"stop","answer":"1"}
+{"pair":314,"provider":"F","finish":"stop","answer":"1"}
+{"pair":315,"provider":"F","finish":"stop","answer":"1"}
+{"pair":315,"provider":"V","finish":"stop","answer":"1"}
+{"pair":316,"provider":"V","finish":"stop","answer":"3"}
+{"pair":316,"provider":"F","finish":"stop","answer":"3"}
+{"pair":317,"provider":"F","finish":"stop","answer":"1"}
+{"pair":317,"provider":"V","finish":"stop","answer":"1"}
+{"pair":318,"provider":"V","finish":"stop","answer":"4"}
+{"pair":318,"provider":"F","finish":"stop","answer":"4"}
+{"pair":319,"provider":"F","finish":"stop","answer":"2"}
+{"pair":319,"provider":"V","finish":"stop","answer":"2"}
+{"pair":320,"provider":"V","finish":"stop","answer":"2"}
+{"pair":320,"provider":"F","finish":"stop","answer":"2"}
+{"pair":321,"provider":"F","finish":"stop","answer":"2"}
+{"pair":321,"provider":"V","finish":"stop","answer":""}
+{"pair":322,"provider":"V","finish":"stop","answer":"3"}
+{"pair":322,"provider":"F","finish":"stop","answer":"3"}
+{"pair":323,"provider":"F","finish":"stop","answer":"3"}
+{"pair":323,"provider":"V","finish":"stop","answer":"3"}
+{"pair":324,"provider":"V","finish":"stop","answer":"1"}
+{"pair":324,"provider":"F","finish":"stop","answer":"1"}
+{"pair":325,"provider":"F","finish":"stop","answer":"3"}
+{"pair":325,"provider":"V","finish":"stop","answer":"3"}
+{"pair":326,"provider":"V","finish":"stop","answer":"1"}
+{"pair":326,"provider":"F","finish":"stop","answer":"1"}
+{"pair":327,"provider":"F","finish":"stop","answer":"3"}
+{"pair":327,"provider":"V","finish":"stop","answer":"3"}
+{"pair":328,"provider":"V","finish":"stop","answer":"1"}
+{"pair":328,"provider":"F","finish":"stop","answer":"1"}
+{"pair":329,"provider":"F","finish":"stop","answer":"1"}
+{"pair":329,"provider":"V","finish":"stop","answer":"1"}
+{"pair":330,"provider":"V","finish":"stop","answer":"3"}
+{"pair":330,"provider":"F","finish":"stop","answer":"3"}
+{"pair":331,"provider":"F","finish":"stop","answer":"4"}
+{"pair":331,"provider":"V","finish":"stop","answer":"4"}
+{"pair":332,"provider":"V","finish":"stop","answer":"3"}
+{"pair":332,"provider":"F","finish":"stop","answer":"3"}
+{"pair":333,"provider":"F","finish":"stop","answer":"3"}
+{"pair":333,"provider":"V","finish":"stop","answer":"3"}
+{"pair":334,"provider":"V","finish":"stop","answer":"2"}
+{"pair":334,"provider":"F","finish":"stop","answer":"2"}
+{"pair":335,"provider":"F","finish":"stop","answer":"1"}
+{"pair":335,"provider":"V","finish":"stop","answer":"1"}
+{"pair":336,"provider":"V","finish":"stop","answer":"2"}
+{"pair":336,"provider":"F","finish":"stop","answer":"2"}
+{"pair":337,"provider":"F","finish":"stop","answer":"2"}
+{"pair":337,"provider":"V","finish":"stop","answer":"2"}
+{"pair":338,"provider":"V","finish":"stop","answer":"2"}
+{"pair":338,"provider":"F","finish":"stop","answer":"2"}
+{"pair":339,"provider":"F","finish":"stop","answer":"1"}
+{"pair":339,"provider":"V","finish":"stop","answer":"1"}
+{"pair":340,"provider":"V","finish":"stop","answer":"3"}
+{"pair":340,"provider":"F","finish":"stop","answer":"3"}
+{"pair":341,"provider":"F","finish":"stop","answer":"1"}
+{"pair":341,"provider":"V","finish":"stop","answer":"1"}
+{"pair":342,"provider":"V","finish":"stop","answer":"2"}
+{"pair":342,"provider":"F","finish":"stop","answer":"2"}
+{"pair":343,"provider":"F","finish":"stop","answer":"2"}
+{"pair":343,"provider":"V","finish":"stop","answer":"2"}
+{"pair":344,"provider":"V","finish":"stop","answer":"1"}
+{"pair":344,"provider":"F","finish":"stop","answer":"1"}
+{"pair":345,"provider":"F","finish":"stop","answer":"2"}
+{"pair":345,"provider":"V","finish":"stop","answer":"2"}
+{"pair":346,"provider":"V","finish":"stop","answer":"3"}
+{"pair":346,"provider":"F","finish":"stop","answer":"3"}
+{"pair":347,"provider":"F","finish":"stop","answer":"2"}
+{"pair":347,"provider":"V","finish":"stop","answer":"2"}
+{"pair":348,"provider":"V","finish":"stop","answer":"3"}
+{"pair":348,"provider":"F","finish":"stop","answer":"3"}
+{"pair":349,"provider":"F","finish":"stop","answer":"2"}
+{"pair":349,"provider":"V","finish":"stop","answer":"2"}
+{"pair":350,"provider":"V","finish":"stop","answer":"3"}
+{"pair":350,"provider":"F","finish":"stop","answer":"3"}
+{"pair":351,"provider":"F","finish":"stop","answer":"1"}
+{"pair":351,"provider":"V","finish":"stop","answer":"3"}
+{"pair":352,"provider":"V","finish":"stop","answer":"1"}
+{"pair":352,"provider":"F","finish":"stop","answer":"1"}
+{"pair":353,"provider":"F","finish":"stop","answer":"4"}
+{"pair":353,"provider":"V","finish":"stop","answer":"4"}
+{"pair":354,"provider":"V","finish":"stop","answer":"1"}
+{"pair":354,"provider":"F","finish":"stop","answer":"1"}
+{"pair":355,"provider":"F","finish":"stop","answer":"3"}
+{"pair":355,"provider":"V","finish":"stop","answer":"1"}
+{"pair":356,"provider":"V","finish":"stop","answer":"2"}
+{"pair":356,"provider":"F","finish":"stop","answer":"2"}
+{"pair":357,"provider":"F","finish":"stop","answer":"3"}
+{"pair":357,"provider":"V","finish":"stop","answer":"3"}
+{"pair":358,"provider":"V","finish":"stop","answer":"1"}
+{"pair":358,"provider":"F","finish":"stop","answer":"1"}
+{"pair":359,"provider":"F","finish":"stop","answer":"1"}
+{"pair":359,"provider":"V","finish":"stop","answer":"1"}
+{"pair":360,"provider":"V","finish":"stop","answer":"2"}
+{"pair":360,"provider":"F","finish":"stop","answer":"2"}
+{"pair":361,"provider":"F","finish":"stop","answer":"1"}
+{"pair":361,"provider":"V","finish":"stop","answer":"1"}
+{"pair":362,"provider":"V","finish":"stop","answer":"3"}
+{"pair":362,"provider":"F","finish":"stop","answer":"3"}
+{"pair":363,"provider":"F","finish":"stop","answer":"1"}
+{"pair":363,"provider":"V","finish":"stop","answer":"3"}
+{"pair":364,"provider":"V","finish":"stop","answer":"4"}
+{"pair":364,"provider":"F","finish":"stop","answer":"4"}
+{"pair":365,"provider":"F","finish":"stop","answer":"1"}
+{"pair":365,"provider":"V","finish":"stop","answer":"1"}
+{"pair":366,"provider":"V","finish":"stop","answer":""}
+{"pair":366,"provider":"F","finish":"stop","answer":"1"}
+{"pair":367,"provider":"F","finish":"stop","answer":"1"}
+{"pair":367,"provider":"V","finish":"stop","answer":"1"}
+{"pair":368,"provider":"V","finish":"stop","answer":"2"}
+{"pair":368,"provider":"F","finish":"stop","answer":"2"}
+{"pair":369,"provider":"F","finish":"stop","answer":"4"}
+{"pair":369,"provider":"V","finish":"stop","answer":"4"}
+{"pair":370,"provider":"V","finish":"stop","answer":"1"}
+{"pair":370,"provider":"F","finish":"stop","answer":"1"}
+{"pair":371,"provider":"F","finish":"stop","answer":"2"}
+{"pair":371,"provider":"V","finish":"stop","answer":"3"}
+{"pair":372,"provider":"V","finish":"stop","answer":"3"}
+{"pair":372,"provider":"F","finish":"stop","answer":"3"}
+{"pair":373,"provider":"F","finish":"stop","answer":"3"}
+{"pair":373,"provider":"V","finish":"stop","answer":"3"}
+{"pair":374,"provider":"V","finish":"stop","answer":"4"}
+{"pair":374,"provider":"F","finish":"stop","answer":"4"}
+{"pair":375,"provider":"F","finish":"stop","answer":"4"}
+{"pair":375,"provider":"V","finish":"stop","answer":"4"}
+{"pair":376,"provider":"V","finish":"stop","answer":"3"}
+{"pair":376,"provider":"F","finish":"stop","answer":"3"}
+{"pair":377,"provider":"F","finish":"stop","answer":"1"}
+{"pair":377,"provider":"V","finish":"stop","answer":"3"}
+{"pair":378,"provider":"V","finish":"stop","answer":"4"}
+{"pair":378,"provider":"F","finish":"stop","answer":"4"}
+{"pair":379,"provider":"F","finish":"stop","answer":"1"}
+{"pair":379,"provider":"V","finish":"stop","answer":"1"}
+{"pair":380,"provider":"V","finish":"stop","answer":"3"}
+{"pair":380,"provider":"F","finish":"stop","answer":"3"}
+{"pair":381,"provider":"F","finish":"stop","answer":"2"}
+{"pair":381,"provider":"V","finish":"stop","answer":"2"}
+{"pair":382,"provider":"V","finish":"stop","answer":"3"}
+{"pair":382,"provider":"F","finish":"stop","answer":"1"}
+{"pair":383,"provider":"F","finish":"stop","answer":"3"}
+{"pair":383,"provider":"V","finish":"stop","answer":"3"}
+{"pair":384,"provider":"V","finish":"stop","answer":"1"}
+{"pair":384,"provider":"F","finish":"stop","answer":"1"}
+{"pair":385,"provider":"F","finish":"stop","answer":"1"}
+{"pair":385,"provider":"V","finish":"stop","answer":"1"}
+{"pair":386,"provider":"V","finish":"stop","answer":"3"}
+{"pair":386,"provider":"F","finish":"stop","answer":"3"}
+{"pair":387,"provider":"F","finish":"stop","answer":"1"}
+{"pair":387,"provider":"V","finish":"stop","answer":"1"}
+{"pair":388,"provider":"V","finish":"stop","answer":"3"}
+{"pair":388,"provider":"F","finish":"stop","answer":"3"}
+{"pair":389,"provider":"F","finish":"stop","answer":"2"}
+{"pair":389,"provider":"V","finish":"stop","answer":"2"}
+{"pair":390,"provider":"V","finish":"stop","answer":"1"}
+{"pair":390,"provider":"F","finish":"stop","answer":"1"}
+{"pair":391,"provider":"F","finish":"stop","answer":"1"}
+{"pair":391,"provider":"V","finish":"stop","answer":"1"}
+{"pair":392,"provider":"V","finish":"stop","answer":"2"}
+{"pair":392,"provider":"F","finish":"stop","answer":"2"}
+{"pair":393,"provider":"F","finish":"stop","answer":"2"}
+{"pair":393,"provider":"V","finish":"stop","answer":"3"}
+{"pair":394,"provider":"V","finish":"stop","answer":"1"}
+{"pair":394,"provider":"F","finish":"stop","answer":"1"}
+{"pair":395,"provider":"F","finish":"stop","answer":"3"}
+{"pair":395,"provider":"V","finish":"stop","answer":"2"}
+{"pair":396,"provider":"V","finish":"stop","answer":"2"}
+{"pair":396,"provider":"F","finish":"stop","answer":"2"}
+{"pair":397,"provider":"F","finish":"stop","answer":"1"}
+{"pair":397,"provider":"V","finish":"stop","answer":"1"}
+{"pair":398,"provider":"V","finish":"stop","answer":"1"}
+{"pair":398,"provider":"F","finish":"stop","answer":"1"}
+{"pair":399,"provider":"F","finish":"stop","answer":"3"}
+{"pair":399,"provider":"V","finish":"stop","answer":"3"}
+{"pair":400,"provider":"V","finish":"stop","answer":"2"}
+{"pair":400,"provider":"F","finish":"stop","answer":"2"}
+{"pair":401,"provider":"F","finish":"stop","answer":"3"}
+{"pair":401,"provider":"V","finish":"stop","answer":"3"}
+{"pair":402,"provider":"V","finish":"stop","answer":"1"}
+{"pair":402,"provider":"F","finish":"stop","answer":"1"}
+{"pair":403,"provider":"F","finish":"stop","answer":"3"}
+{"pair":403,"provider":"V","finish":"stop","answer":"3"}
+{"pair":404,"provider":"V","finish":"stop","answer":"4"}
+{"pair":404,"provider":"F","finish":"stop","answer":"4"}
+{"pair":405,"provider":"F","finish":"stop","answer":"1"}
+{"pair":405,"provider":"V","finish":"stop","answer":"1"}
+{"pair":406,"provider":"V","finish":"stop","answer":"2"}
+{"pair":406,"provider":"F","finish":"stop","answer":"1"}
+{"pair":407,"provider":"F","finish":"stop","answer":"2"}
+{"pair":407,"provider":"V","finish":"stop","answer":"2"}
+{"pair":408,"provider":"V","finish":"stop","answer":"4"}
+{"pair":408,"provider":"F","finish":"stop","answer":"4"}
+{"pair":409,"provider":"F","finish":"stop","answer":"3"}
+{"pair":409,"provider":"V","finish":"stop","answer":"3"}
+{"pair":410,"provider":"V","finish":"stop","answer":"3"}
+{"pair":410,"provider":"F","finish":"stop","answer":"3"}
+{"pair":411,"provider":"F","finish":"stop","answer":"4"}
+{"pair":411,"provider":"V","finish":"stop","answer":"4"}
+{"pair":412,"provider":"V","finish":"stop","answer":"1"}
+{"pair":412,"provider":"F","finish":"stop","answer":"1"}
+{"pair":413,"provider":"F","finish":"stop","answer":"3"}
+{"pair":413,"provider":"V","finish":"stop","answer":"3"}
+{"pair":414,"provider":"V","finish":"stop","answer":"3"}
+{"pair":414,"provider":"F","finish":"stop","answer":"3"}
+{"pair":415,"provider":"F","finish":"stop","answer":"1"}
+{"pair":415,"provider":"V","finish":"stop","answer":"1"}
+{"pair":416,"provider":"V","finish":"stop","answer":"3"}
+{"pair":416,"provider":"F","finish":"stop","answer":"3"}
+{"pair":417,"provider":"F","finish":"stop","answer":"1"}
+{"pair":417,"provider":"V","finish":"stop","answer":"1"}
+{"pair":418,"provider":"V","finish":"stop","answer":"2"}
+{"pair":418,"provider":"F","finish":"stop","answer":"2"}
+{"pair":419,"provider":"F","finish":"stop","answer":"1"}
+{"pair":419,"provider":"V","finish":"stop","answer":"3"}
+{"pair":420,"provider":"V","finish":"stop","answer":"3"}
+{"pair":420,"provider":"F","finish":"stop","answer":"3"}
+{"pair":421,"provider":"F","finish":"stop","answer":"2"}
+{"pair":421,"provider":"V","finish":"stop","answer":"2"}
+{"pair":422,"provider":"V","finish":"stop","answer":"2"}
+{"pair":422,"provider":"F","finish":"stop","answer":"2"}
+{"pair":423,"provider":"F","finish":"stop","answer":"3"}
+{"pair":423,"provider":"V","finish":"stop","answer":"3"}
+{"pair":424,"provider":"V","finish":"stop","answer":"2"}
+{"pair":424,"provider":"F","finish":"stop","answer":"1"}
+{"pair":425,"provider":"F","finish":"stop","answer":"3"}
+{"pair":425,"provider":"V","finish":"stop","answer":"1"}
+{"pair":426,"provider":"V","finish":"stop","answer":"3"}
+{"pair":426,"provider":"F","finish":"stop","answer":"3"}
+{"pair":427,"provider":"F","finish":"stop","answer":"4"}
+{"pair":427,"provider":"V","finish":"stop","answer":"4"}
+{"pair":428,"provider":"V","finish":"stop","answer":"3"}
+{"pair":428,"provider":"F","finish":"stop","answer":"3"}
+{"pair":429,"provider":"F","finish":"stop","answer":"2"}
+{"pair":429,"provider":"V","finish":"stop","answer":"3"}
+{"pair":430,"provider":"V","finish":"stop","answer":"2"}
+{"pair":430,"provider":"F","finish":"stop","answer":"2"}
+{"pair":431,"provider":"F","finish":"stop","answer":"1"}
+{"pair":431,"provider":"V","finish":"stop","answer":"1"}
+{"pair":432,"provider":"V","finish":"stop","answer":"2"}
+{"pair":432,"provider":"F","finish":"stop","answer":"2"}
+{"pair":433,"provider":"F","finish":"stop","answer":"2"}
+{"pair":433,"provider":"V","finish":"stop","answer":"2"}
+{"pair":434,"provider":"V","finish":"stop","answer":"2"}
+{"pair":434,"provider":"F","finish":"stop","answer":"2"}
+{"pair":435,"provider":"F","finish":"stop","answer":"4"}
+{"pair":435,"provider":"V","finish":"stop","answer":"4"}
+{"pair":436,"provider":"V","finish":"stop","answer":"1"}
+{"pair":436,"provider":"F","finish":"stop","answer":"1"}
+{"pair":437,"provider":"F","finish":"stop","answer":"2"}
+{"pair":437,"provider":"V","finish":"stop","answer":"2"}
+{"pair":438,"provider":"V","finish":"stop","answer":"4"}
+{"pair":438,"provider":"F","finish":"stop","answer":"4"}
+{"pair":439,"provider":"F","finish":"stop","answer":"2"}
+{"pair":439,"provider":"V","finish":"stop","answer":"1"}
+{"pair":440,"provider":"V","finish":"stop","answer":"1"}
+{"pair":440,"provider":"F","finish":"stop","answer":"1"}
+{"pair":441,"provider":"F","finish":"stop","answer":"2"}
+{"pair":441,"provider":"V","finish":"stop","answer":"4"}
+{"pair":442,"provider":"V","finish":"stop","answer":"4"}
+{"pair":442,"provider":"F","finish":"stop","answer":"4"}
+{"pair":443,"provider":"V","finish":"stop","answer":"4"}
+{"pair":443,"provider":"F","finish":"stop","answer":"4"}
+{"pair":444,"provider":"F","finish":"stop","answer":"2"}
+{"pair":444,"provider":"V","finish":"stop","answer":"2"}
+{"pair":445,"provider":"V","finish":"stop","answer":"1"}
+{"pair":445,"provider":"F","finish":"stop","answer":"1"}
+{"pair":446,"provider":"F","finish":"stop","answer":"1"}
+{"pair":446,"provider":"V","finish":"stop","answer":"1"}
+{"pair":447,"provider":"V","finish":"stop","answer":"4"}
+{"pair":447,"provider":"F","finish":"stop","answer":"4"}
+{"pair":448,"provider":"F","finish":"stop","answer":"1"}
+{"pair":448,"provider":"V","finish":"stop","answer":"1"}
+{"pair":449,"provider":"V","finish":"stop","answer":"2"}
+{"pair":449,"provider":"F","finish":"stop","answer":"2"}
+{"pair":450,"provider":"F","finish":"stop","answer":"3"}
+{"pair":450,"provider":"V","finish":"stop","answer":"3"}
+{"pair":451,"provider":"V","finish":"stop","answer":"2"}
+{"pair":451,"provider":"F","finish":"stop","answer":"2"}
+{"pair":452,"provider":"F","finish":"stop","answer":"3"}
+{"pair":452,"provider":"V","finish":"stop","answer":"3"}
+{"pair":453,"provider":"V","finish":"stop","answer":"2"}
+{"pair":453,"provider":"F","finish":"stop","answer":"2"}
+{"pair":454,"provider":"F","finish":"stop","answer":"2"}
+{"pair":454,"provider":"V","finish":"stop","answer":"2"}
+{"pair":455,"provider":"V","finish":"stop","answer":"2"}
+{"pair":455,"provider":"F","finish":"stop","answer":"2"}
+{"pair":456,"provider":"F","finish":"stop","answer":"3"}
+{"pair":456,"provider":"V","finish":"stop","answer":"3"}
+{"pair":457,"provider":"V","finish":"stop","answer":"2"}
+{"pair":457,"provider":"F","finish":"stop","answer":"2"}
+{"pair":458,"provider":"F","finish":"stop","answer":"2"}
+{"pair":458,"provider":"V","finish":"stop","answer":"2"}
+{"pair":459,"provider":"V","finish":"stop","answer":"2"}
+{"pair":459,"provider":"F","finish":"stop","answer":"2"}
+{"pair":460,"provider":"F","finish":"stop","answer":"1"}
+{"pair":460,"provider":"V","finish":"stop","answer":"1"}
+{"pair":461,"provider":"V","finish":"stop","answer":"3"}
+{"pair":461,"provider":"F","finish":"stop","answer":"3"}
+{"pair":462,"provider":"F","finish":"stop","answer":"1"}
+{"pair":462,"provider":"V","finish":"stop","answer":"1"}
+{"pair":463,"provider":"V","finish":"stop","answer":"1"}
+{"pair":463,"provider":"F","finish":"stop","answer":"1"}
+{"pair":464,"provider":"F","finish":"stop","answer":"4"}
+{"pair":464,"provider":"V","finish":"stop","answer":"4"}
+{"pair":465,"provider":"V","finish":"stop","answer":"2"}
+{"pair":465,"provider":"F","finish":"stop","answer":"2"}
+{"pair":466,"provider":"F","finish":"stop","answer":"2"}
+{"pair":466,"provider":"V","finish":"stop","answer":"2"}
+{"pair":467,"provider":"V","finish":"stop","answer":"1"}
+{"pair":467,"provider":"F","finish":"stop","answer":"1"}
+{"pair":468,"provider":"F","finish":"stop","answer":"3"}
+{"pair":468,"provider":"V","finish":"stop","answer":"3"}
+{"pair":469,"provider":"V","finish":"stop","answer":"4"}
+{"pair":469,"provider":"F","finish":"stop","answer":"4"}
+{"pair":470,"provider":"F","finish":"stop","answer":"3"}
+{"pair":470,"provider":"V","finish":"stop","answer":"3"}
+{"pair":471,"provider":"V","finish":"stop","answer":"1"}
+{"pair":471,"provider":"F","finish":"stop","answer":"1"}
+{"pair":472,"provider":"F","finish":"stop","answer":"3"}
+{"pair":472,"provider":"V","finish":"stop","answer":"3"}
+{"pair":473,"provider":"F","finish":"stop","answer":"3"}
+{"pair":473,"provider":"V","finish":"stop","answer":"3"}
+{"pair":474,"provider":"V","finish":"timeout","answer":""}
+{"pair":474,"provider":"F","finish":"stop","answer":"1"}
+{"pair":475,"provider":"F","finish":"stop","answer":"2"}
+{"pair":475,"provider":"V","finish":"stop","answer":"2"}
+{"pair":476,"provider":"V","finish":"stop","answer":"2"}
+{"pair":476,"provider":"F","finish":"stop","answer":"2"}
+{"pair":477,"provider":"F","finish":"stop","answer":"3"}
+{"pair":477,"provider":"V","finish":"stop","answer":"3"}
+{"pair":478,"provider":"V","finish":"stop","answer":"1"}
+{"pair":478,"provider":"F","finish":"stop","answer":"1"}
+{"pair":479,"provider":"V","finish":"stop","answer":"2"}
+{"pair":479,"provider":"F","finish":"stop","answer":"2"}
+{"pair":480,"provider":"F","finish":"stop","answer":"3"}
+{"pair":480,"provider":"V","finish":"stop","answer":"3"}
+{"pair":481,"provider":"V","finish":"stop","answer":"4"}
+{"pair":481,"provider":"F","finish":"stop","answer":"4"}
+{"pair":482,"provider":"F","finish":"stop","answer":"1"}
+{"pair":482,"provider":"V","finish":"stop","answer":"1"}
+{"pair":483,"provider":"V","finish":"stop","answer":"4"}
+{"pair":483,"provider":"F","finish":"stop","answer":"4"}
+{"pair":484,"provider":"F","finish":"stop","answer":"3"}
+{"pair":484,"provider":"V","finish":"stop","answer":"3"}
+{"pair":485,"provider":"V","finish":"stop","answer":"4"}
+{"pair":485,"provider":"F","finish":"stop","answer":"4"}
+{"pair":486,"provider":"F","finish":"stop","answer":"2"}
+{"pair":486,"provider":"V","finish":"stop","answer":"2"}
+{"pair":487,"provider":"V","finish":"stop","answer":"4"}
+{"pair":487,"provider":"F","finish":"stop","answer":"4"}
+{"pair":488,"provider":"F","finish":"stop","answer":"1"}
+{"pair":488,"provider":"V","finish":"stop","answer":"1"}
+{"pair":489,"provider":"V","finish":"stop","answer":"1"}
+{"pair":489,"provider":"F","finish":"stop","answer":"1"}
+{"pair":490,"provider":"F","finish":"stop","answer":"2"}
+{"pair":490,"provider":"V","finish":"stop","answer":"2"}
+{"pair":491,"provider":"V","finish":"stop","answer":"3"}
+{"pair":491,"provider":"F","finish":"stop","answer":"3"}
+{"pair":492,"provider":"F","finish":"stop","answer":"2"}
+{"pair":492,"provider":"V","finish":"stop","answer":"2"}
+{"pair":493,"provider":"V","finish":"stop","answer":"1"}
+{"pair":493,"provider":"F","finish":"stop","answer":"1"}
+{"pair":494,"provider":"F","finish":"stop","answer":"2"}
+{"pair":494,"provider":"V","finish":"stop","answer":"\n3"}
+{"pair":495,"provider":"V","finish":"stop","answer":"3"}
+{"pair":495,"provider":"F","finish":"stop","answer":"1"}
+{"pair":496,"provider":"F","finish":"stop","answer":"3"}
+{"pair":496,"provider":"V","finish":"stop","answer":"3"}
+{"pair":497,"provider":"V","finish":"stop","answer":"3"}
+{"pair":497,"provider":"F","finish":"stop","answer":"3"}
+{"pair":498,"provider":"F","finish":"stop","answer":"3"}
+{"pair":498,"provider":"V","finish":"stop","answer":"3"}
+{"pair":499,"provider":"V","finish":"stop","answer":"1"}
+{"pair":499,"provider":"F","finish":"stop","answer":"1"}
+{"pair":500,"provider":"F","finish":"stop","answer":"2"}
+{"pair":500,"provider":"V","finish":"stop","answer":"2"}
+{"pair":501,"provider":"V","finish":"stop","answer":"\n1\n"}
+{"pair":501,"provider":"F","finish":"stop","answer":"1"}
+{"pair":502,"provider":"F","finish":"stop","answer":"2"}
+{"pair":502,"provider":"V","finish":"stop","answer":"2"}
+{"pair":503,"provider":"F","finish":"stop","answer":"3"}
+{"pair":503,"provider":"V","finish":"stop","answer":"3"}
+{"pair":504,"provider":"V","finish":"stop","answer":"2"}
+{"pair":504,"provider":"F","finish":"stop","answer":"2"}
+{"pair":505,"provider":"F","finish":"stop","answer":"3"}
+{"pair":505,"provider":"V","finish":"stop","answer":"3"}
+{"pair":506,"provider":"V","finish":"stop","answer":"1"}
+{"pair":506,"provider":"F","finish":"stop","answer":"1"}
+{"pair":507,"provider":"F","finish":"stop","answer":"1"}
+{"pair":507,"provider":"V","finish":"stop","answer":"1"}
+{"pair":508,"provider":"V","finish":"stop","answer":"2"}
+{"pair":508,"provider":"F","finish":"stop","answer":"2"}
+{"pair":509,"provider":"F","finish":"stop","answer":"2"}
+{"pair":509,"provider":"V","finish":"stop","answer":"2"}
+{"pair":510,"provider":"V","finish":"stop","answer":"2"}
+{"pair":510,"provider":"F","finish":"stop","answer":"2"}
+{"pair":511,"provider":"F","finish":"stop","answer":"2"}
+{"pair":511,"provider":"V","finish":"stop","answer":"2"}
+{"pair":512,"provider":"V","finish":"stop","answer":"4"}
+{"pair":512,"provider":"F","finish":"stop","answer":"4"}
+{"pair":513,"provider":"F","finish":"stop","answer":"2"}
+{"pair":513,"provider":"V","finish":"stop","answer":"2"}
+{"pair":514,"provider":"V","finish":"stop","answer":"1"}
+{"pair":514,"provider":"F","finish":"stop","answer":"1"}
+{"pair":515,"provider":"F","finish":"stop","answer":"1"}
+{"pair":515,"provider":"V","finish":"stop","answer":"1"}
+{"pair":516,"provider":"V","finish":"stop","answer":"2"}
+{"pair":516,"provider":"F","finish":"stop","answer":"2"}
+{"pair":517,"provider":"F","finish":"stop","answer":"3"}
+{"pair":517,"provider":"V","finish":"stop","answer":"4"}
+{"pair":518,"provider":"V","finish":"stop","answer":"3"}
+{"pair":518,"provider":"F","finish":"stop","answer":"3"}
+{"pair":519,"provider":"F","finish":"stop","answer":"4"}
+{"pair":519,"provider":"V","finish":"stop","answer":"2"}
+{"pair":520,"provider":"V","finish":"stop","answer":"2"}
+{"pair":520,"provider":"F","finish":"stop","answer":"2"}
+{"pair":521,"provider":"F","finish":"stop","answer":"1"}
+{"pair":521,"provider":"V","finish":"stop","answer":"1"}
+{"pair":522,"provider":"V","finish":"stop","answer":"2"}
+{"pair":522,"provider":"F","finish":"stop","answer":"3"}
+{"pair":523,"provider":"F","finish":"stop","answer":"1"}
+{"pair":523,"provider":"V","finish":"stop","answer":"1"}
+{"pair":524,"provider":"V","finish":"stop","answer":"3"}
+{"pair":524,"provider":"F","finish":"stop","answer":"2"}
+{"pair":525,"provider":"F","finish":"stop","answer":"2"}
+{"pair":525,"provider":"V","finish":"stop","answer":"2"}
+{"pair":526,"provider":"V","finish":"stop","answer":"2"}
+{"pair":526,"provider":"F","finish":"stop","answer":"2"}
+{"pair":527,"provider":"F","finish":"stop","answer":"3"}
+{"pair":527,"provider":"V","finish":"stop","answer":"3"}
+{"pair":528,"provider":"V","finish":"stop","answer":"2"}
+{"pair":528,"provider":"F","finish":"stop","answer":"1"}
+{"pair":529,"provider":"F","finish":"stop","answer":"2"}
+{"pair":529,"provider":"V","finish":"stop","answer":"2"}
+{"pair":530,"provider":"V","finish":"stop","answer":"3"}
+{"pair":530,"provider":"F","finish":"stop","answer":"3"}
+{"pair":531,"provider":"F","finish":"stop","answer":"2"}
+{"pair":531,"provider":"V","finish":"stop","answer":"2"}
+{"pair":532,"provider":"V","finish":"stop","answer":"3"}
+{"pair":532,"provider":"F","finish":"stop","answer":"3"}
+{"pair":533,"provider":"F","finish":"stop","answer":"2"}
+{"pair":533,"provider":"V","finish":"stop","answer":"3"}
+{"pair":534,"provider":"V","finish":"stop","answer":"2"}
+{"pair":534,"provider":"F","finish":"stop","answer":"2"}
+{"pair":535,"provider":"F","finish":"stop","answer":"2"}
+{"pair":535,"provider":"V","finish":"stop","answer":"2"}
+{"pair":536,"provider":"V","finish":"stop","answer":"1"}
+{"pair":536,"provider":"F","finish":"stop","answer":"1"}
+{"pair":537,"provider":"F","finish":"stop","answer":"2"}
+{"pair":537,"provider":"V","finish":"stop","answer":"2"}
+{"pair":538,"provider":"V","finish":"stop","answer":"4"}
+{"pair":538,"provider":"F","finish":"stop","answer":"2"}
+{"pair":539,"provider":"F","finish":"stop","answer":"2"}
+{"pair":539,"provider":"V","finish":"stop","answer":"2"}
+{"pair":540,"provider":"V","finish":"stop","answer":"1"}
+{"pair":540,"provider":"F","finish":"stop","answer":"4"}
+{"pair":541,"provider":"F","finish":"stop","answer":"3"}
+{"pair":541,"provider":"V","finish":"stop","answer":"3"}
+{"pair":542,"provider":"V","finish":"stop","answer":"1"}
+{"pair":542,"provider":"F","finish":"stop","answer":"1"}
+{"pair":543,"provider":"F","finish":"stop","answer":"2"}
+{"pair":543,"provider":"V","finish":"stop","answer":"2"}
+{"pair":544,"provider":"V","finish":"stop","answer":"3"}
+{"pair":544,"provider":"F","finish":"stop","answer":"2"}
+{"pair":545,"provider":"F","finish":"stop","answer":"2"}
+{"pair":545,"provider":"V","finish":"stop","answer":"2"}
+{"pair":546,"provider":"V","finish":"stop","answer":"2"}
+{"pair":546,"provider":"F","finish":"stop","answer":"2"}
+{"pair":547,"provider":"F","finish":"stop","answer":"3"}
+{"pair":547,"provider":"V","finish":"stop","answer":"3"}
+{"pair":548,"provider":"V","finish":"stop","answer":"4"}
+{"pair":548,"provider":"F","finish":"stop","answer":"4"}
+{"pair":549,"provider":"F","finish":"stop","answer":"3"}
+{"pair":549,"provider":"V","finish":"stop","answer":"3"}
+{"pair":550,"provider":"V","finish":"stop","answer":"1"}
+{"pair":550,"provider":"F","finish":"stop","answer":"1"}
+{"pair":551,"provider":"F","finish":"stop","answer":"3"}
+{"pair":551,"provider":"V","finish":"stop","answer":"3"}
+{"pair":552,"provider":"V","finish":"stop","answer":"4"}
+{"pair":552,"provider":"F","finish":"stop","answer":"4"}
+{"pair":553,"provider":"F","finish":"stop","answer":"3"}
+{"pair":553,"provider":"V","finish":"stop","answer":"3"}
+{"pair":554,"provider":"V","finish":"stop","answer":"3"}
+{"pair":554,"provider":"F","finish":"stop","answer":"1"}
+{"pair":555,"provider":"F","finish":"stop","answer":"1"}
+{"pair":555,"provider":"V","finish":"stop","answer":"1"}
+{"pair":556,"provider":"V","finish":"stop","answer":"2"}
+{"pair":556,"provider":"F","finish":"stop","answer":"3"}
+{"pair":557,"provider":"F","finish":"stop","answer":"1"}
+{"pair":557,"provider":"V","finish":"stop","answer":"1"}
+{"pair":558,"provider":"V","finish":"stop","answer":"2"}
+{"pair":558,"provider":"F","finish":"stop","answer":"2"}
+{"pair":559,"provider":"F","finish":"stop","answer":"3"}
+{"pair":559,"provider":"V","finish":"stop","answer":"3"}
+{"pair":560,"provider":"V","finish":"stop","answer":"2"}
+{"pair":560,"provider":"F","finish":"stop","answer":"3"}
+{"pair":561,"provider":"F","finish":"stop","answer":"3"}
+{"pair":561,"provider":"V","finish":"stop","answer":"3"}
+{"pair":562,"provider":"V","finish":"stop","answer":"3"}
+{"pair":562,"provider":"F","finish":"stop","answer":"2"}

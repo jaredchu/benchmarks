@@ -11,7 +11,31 @@ Code and measurements behind my [jaredchu.com](https://jaredchu.com/) posts. Eac
 
 ## Read the answers
 
-The [December 9, 2026 answer file](2026-12-09-deepseek-v4-1-flash/responses.jsonl) contains all 360 visible responses: 180 from the DeepSeek API and 180 from FPT AI Factory (`VN:DeepSeek-V4.1-Flash`). These AI-generated answers may contain errors or omissions and are for reference only. [Regrade both APIs](2026-12-09-deepseek-v4-1-flash/#inspect-and-regrade-both-apis) separately from replaying measurements. The later comparisons do not include answer files. The 306 additional token-limit calls have only labels and measurements, not an answer archive.
+The [December 9, 2026 answer file](2026-12-09-deepseek-v4-1-flash/responses.jsonl) contains all 360 visible responses: 180 from the DeepSeek API and 180 from FPT AI Factory (`VN:DeepSeek-V4.1-Flash`). These AI-generated answers may contain errors or omissions and are for reference only. [Regrade both APIs](2026-12-09-deepseek-v4-1-flash/#inspect-and-regrade-both-apis) separately from replaying measurements.
+
+### VAI comparisons, December 2026
+
+Each pair contains one attempt from Viettel AI (`VAI-1.3`, V) and one from FPT AI Factory (`VN:DeepSeek-V4.1-Flash`, F). Use both lines of a pair to compare `answer` with `measurements.csv` in the same folder. Join on `pair` **and** `provider`, not row order. `finish` distinguishes `stop`, `length` (cut), `timeout` and `access` (HTTP 401). An empty string means no visible text. These are model responses, not reference answers. They can be wrong. [Response text is not MIT or CC BY licensed here](DATA-LICENSE.md#model-responses).
+
+| Measured | Responses | Example |
+| --- | --- | --- |
+| Dec 22 | [1,248 attempts](2026-12-22-vai-vs-deepseek/responses.jsonl) | Pair 444: which rewrite kept the deadline? |
+| Dec 28-29 | [1,124 attempts](2026-12-29-vai-vs-deepseek-legal/responses.jsonl) | Pair 147: where was the car at the yellow light? |
+| Dec 29 | [2,880 attempts](2026-12-29-vai-thinking/responses.jsonl) | Pair 1: VAI ran out of tokens mid-sentence. |
+
+From the repository root, Python 3.9+, no API or packages needed:
+
+```sh
+python3 -B answers.py
+python3 -B -m unittest test_answers
+python3 -B answers.py --view
+```
+
+The first command verifies file hashes, checks the pair mapping and compares recomputed labels or statuses with the CSV. Matching a label does not mean the answer was correct. The second runs the answer tests. The last also creates `answers.html` in the root. Open it locally to read both answers side by side in Vietnamese. Keep it next to the datasets for download links. It will not overwrite an existing file.
+
+- Writing: check the 24 pair IDs and identical-text flags. The viewer uses the published order in `votes.csv`, not an independent reconstruction of the ballots. No new judging.
+- Driving: only check IDs for the 298 pairs by default. With the [five original PDFs and dependencies](2026-12-29-vai-vs-deepseek-legal/#optional-prompt-reconstruction), run `python3 -B answers.py --pdfs /path/to/local/pdfs` on macOS to grade those too. No bank, option text or separate driving key is bundled. Correct responses can reveal individual choices.
+- No pilots or private reasoning. For the 306 extra token-limit calls, only labels and measurements were retained.
 
 ## Check the numbers offline
 

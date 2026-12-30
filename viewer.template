@@ -1,0 +1,373 @@
+<!doctype html>
+<html lang="vi">
+  <meta charset="utf-8" /><meta name="viewport" content="width=device-width,initial-scale=1" /><meta
+    name="referrer"
+    content="no-referrer"
+  /><meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"
+  /><title>Đọc câu trả lời · The Lazy Developer</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      background: #101215;
+      color: #e9edf3;
+      font: 16px/1.6 system-ui;
+      --blue: #94c5ff;
+      --line: #333a42;
+    }
+    body {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 30px 5vw;
+    }
+    header,
+    nav,
+    section,
+    footer {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    header {
+      justify-content: space-between;
+      margin-bottom: 25px;
+    }
+    a,
+    header b {
+      color: var(--blue);
+      text-underline-offset: 4px;
+    }
+    header b,
+    small {
+      font-size: 13px;
+      letter-spacing: 0.03em;
+    }
+    small,
+    footer,
+    #desc,
+    .tags,
+    summary {
+      color: #b5beca;
+    }
+    h1 {
+      font-size: clamp(24px, 4vw, 34px);
+      line-height: 1.25;
+      margin: 22px 0 0;
+    }
+    p {
+      margin: 10px 0;
+    }
+    #intro {
+      max-width: 76ch;
+    }
+    a,
+    button,
+    input,
+    select {
+      font: inherit;
+    }
+    button,
+    input,
+    select,
+    nav a {
+      border-radius: 7px;
+      background: #1b2026;
+      border: 1px solid var(--line);
+      padding: 7px 12px;
+      color: inherit;
+    }
+    button,
+    nav a,
+    summary {
+      cursor: pointer;
+    }
+    button:disabled {
+      opacity: 0.35;
+      cursor: default;
+    }
+    nav a {
+      text-decoration: none;
+    }
+    nav a[aria-current],
+    button:enabled:hover,
+    nav a:hover {
+      color: var(--blue);
+      background: #182938;
+      border-color: #476481;
+    }
+    section {
+      padding: 20px 0 12px;
+      border-top: 1px solid var(--line);
+      margin-top: 22px;
+    }
+    input {
+      width: 5em;
+    }
+    article {
+      background: #171b20;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      min-width: 0;
+      padding: 17px;
+    }
+    main {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin: 16px 0;
+    }
+    pre:focus-visible {
+      outline: 2px solid var(--blue);
+    }
+    pre {
+      white-space: pre-wrap;
+      max-height: 20rem;
+      overflow: auto;
+      overflow-wrap: anywhere;
+      font:
+        15px/1.6 ui-monospace,
+        monospace;
+      margin: 12px 0 0;
+    }
+    h2 {
+      font-size: 17px;
+      margin: 0 0 4px;
+    }
+    .tags,
+    footer,
+    #desc {
+      font-size: 14px;
+    }
+    footer {
+      border-top: 1px solid var(--line);
+      margin: 24px 0;
+      padding: 15px 0;
+    }
+    details {
+      margin: 8px 0;
+    }
+    #place {
+      margin-left: auto;
+    }
+    #hint {
+      white-space: pre-line;
+      margin-top: 10px;
+      color: var(--blue);
+    }
+    @media (max-width: 680px) {
+      main {
+        grid-template-columns: 1fr;
+      }
+      nav a {
+        font-size: 14px;
+        padding: 6px 9px;
+      }
+      #place {
+        margin: 0;
+      }
+      body {
+        padding-top: 16px;
+      }
+    }
+  </style>
+  <header><b>THE LAZY DEVELOPER / BENCHMARK</b><small>Đo trong tháng 12/2026</small></header>
+  <nav aria-label="Chọn bài">
+    <a href="#viet/444">Tiếng Việt</a><a href="#luat/147">Luật &amp; lái xe</a
+    ><a href="#thinking/1">Thinking</a>
+  </nav>
+  <h1></h1>
+  <small>VAI-1.3 · Viettel AI &nbsp; / &nbsp; VN:DeepSeek-V4.1-Flash · FPT AI Factory</small>
+  <p id="intro"></p>
+  <div id="desc"></div>
+  <p><a id="post">Đọc bài trên blog ↗</a>　<a id="dl" download></a></p>
+  <section>
+    <label>Cặp <input type="number" min="1" id="num" /></label><button id="go">Xem</button
+    ><select id="filter" aria-label="Lọc cặp"></select
+    ><span id="place"></span><button id="prev" aria-label="Cặp trước">←</button
+    ><button id="next" aria-label="Cặp sau">→</button>
+  </section>
+  <div>
+    <b aria-live="polite" id="meta"></b>
+    <div id="hint"></div>
+    <details id="task">
+      <summary></summary>
+      <pre tabindex="0"></pre>
+    </details>
+    <main></main>
+    <div id="vote"></div>
+  </div>
+  <details>
+    <summary>Cách đọc dữ liệu và chấm lại</summary>
+    <p>
+      V = VAI-1.3 của Viettel AI. F = VN:DeepSeek-V4.1-Flash của FPT AI Factory. Trong cùng bộ, dùng
+      <code>pair</code> và <code>provider</code> để ghép JSONL với <a id="csv" download>bảng đo CSV</a>.
+      Không tính lượt thử có mã 0.
+    </p>
+    <p>
+      Không có chữ trả về khác với trả lời sai. Nhãn kết thúc không cho biết câu trả lời đúng hay sai.
+      Trong bài luật, D là đúng, S là sai, H là cần hỏi thêm và X là thiếu quy tắc. Ở bài thinking, A và
+      C tắt, B và D bật thinking. C và D yêu cầu giải thích trước. Hai nhãn nguồn và trường hỏi chỉ so
+      từng trường với đáp án, không tính thay cho kết luận. Bộ tiếng Việt dùng ok cho lượt đạt, mismatch
+      cho câu sai, value_or_schema cho JSON sai giá trị hoặc cấu trúc, cap cho lượt hết token và empty
+      cho lượt kết thúc mà không có chữ.
+    </p>
+    <p>
+      Từ thư mục gốc, chạy <code>python3 -B answers.py</code>. Phần lái xe cần thêm PDF gốc để chấm. Nhãn
+      ok và wrong ở phần này là đúng và sai, format là lỗi định dạng. Không chấm lại lựa chọn của giám
+      khảo ở 24 cặp viết. <a href="README.md">Xem hướng dẫn</a>.
+    </p>
+  </details>
+  <footer>
+    <span>Câu trả lời có thể sai. Không cấp phép MIT hoặc CC BY cho văn bản trả lời.</span>
+  </footer>
+  <script>
+    const data = DATA_HERE;
+    const $ = (s) => document.querySelector(s),
+      num = $("#num"),
+      filter = $("#filter"),
+      tabs = [...document.querySelectorAll("nav a")];
+    const status = {
+      stop: "Kết thúc",
+      length: "Hết token",
+      timeout: "Quá thời gian",
+      access: "Lỗi truy cập 401",
+    };
+    const titles = [
+      "VAI-1.3 và DeepSeek trên FPT AI Factory",
+      "Cho VAI-1.3 thi đúng môn sở trường",
+      "Bật thinking, VAI-1.3 có làm bài tốt hơn không?",
+    ];
+    const intro = [
+      "Ở đề blind08, hai giám khảo cùng chọn một câu. Bạn thử đọc cả hai trước khi mở tên model và phiếu chấm.",
+      "Khi đèn chuyển vàng, xe đã tới vạch dừng chưa? Ở cặp 147, đề chưa cho biết. Thay vì hỏi thêm, hai model lại đưa ra hai kết luận trái ngược.",
+      "Ở cặp đầu, VAI đang viết lý do thì hết 2.048 token. Bạn có thể lọc riêng các lượt bị cắt để xem model đã kịp trả lời đến đâu.",
+    ];
+    const notes = [
+      "Gồm 480 cặp tính điểm chính, 120 cặp thử lại đề cũ và 24 cặp chấm mù.",
+      "264 cặp đọc luật và 298 cặp sát hạch. Không kèm ngân hàng đề. Có thể suy ra một số đáp án từ những lượt được chấm đúng.",
+      "Chỉ có 2.880 lượt chính. 306 lượt thử thêm giới hạn token không lưu văn bản.",
+    ];
+    let i, k, list, n;
+    function draw() {
+      const row = k.rows[n - 1],
+        v = row.vote,
+        providers = v ? [v.A, v.A === "F" ? "V" : "F"] : ["V", "F"];
+      num.value = n;
+      $("#meta").textContent = `#${n} · ${row.meta}`;
+      $("#place").textContent = `${list.indexOf(n) + 1} / ${list.length}`;
+      $("#prev").disabled = n === list[0];
+      $("#next").disabled = n === list.at(-1);
+      $("#task").hidden = !row.task;
+      $("#task").open = false;
+      $("#task pre").textContent = row.task || "";
+      $("#task summary").textContent = row.key ? "Xem hồ sơ (không kèm trích luật)" : "Xem nội dung đề";
+      $("#hint").textContent =
+        row.prompt ||
+        (row.key
+          ? "Kết luận cần trả lời: " + row.key
+          : i === 1
+            ? "Không kèm đề sát hạch. Số câu theo chương I."
+            : "");
+      $("main").replaceChildren();
+      $("#vote").replaceChildren();
+      for (const [j, p] of providers.entries()) {
+        const a = row[p],
+          box = document.createElement("article");
+        for (const [tag, text] of [
+          [
+            "h2",
+            v
+              ? "Câu " + "AB"[j]
+              : p === "V"
+                ? "VAI-1.3 · Viettel AI"
+                : "VN:DeepSeek-V4.1-Flash · FPT AI Factory",
+          ],
+          ["small", status[a.finish] + (v || !a.label ? "" : " · " + a.label)],
+          ["pre", a.answer || "⟨Không có văn bản hiển thị⟩"],
+        ]) {
+          const el = document.createElement(tag);
+          if (tag === "pre") el.tabIndex = 0;
+          el.textContent = text;
+          box.append(el);
+        }
+        $("main").append(box);
+      }
+      if (v) {
+        const d = document.createElement("details"),
+          s = document.createElement("summary");
+        s.textContent = "Mở tên model và phiếu chấm";
+        d.append(
+          s,
+          `A: ${v.A === "F" ? "VN:DeepSeek-V4.1-Flash · FPT AI Factory" : "VAI-1.3 · Viettel AI"}, B: ${v.A === "F" ? "VAI-1.3 · Viettel AI" : "VN:DeepSeek-V4.1-Flash · FPT AI Factory"}. Opus: ${v.opus}. Neon: ${v.neon}. H = hòa, X = cả hai không đạt.`,
+        );
+        $("#vote").append(d);
+      }
+    }
+    function show(j) {
+      n = j;
+      try {
+        history.replaceState(null, "", tabs[i].hash.split("/")[0] + "/" + j);
+      } catch {}
+      draw();
+    }
+    function reset() {
+      list = k.rows.map((_, j) => j + 1);
+      filter.selectedIndex = 0;
+    }
+    function openTab() {
+      const [key, id] = location.hash.split("/");
+      i = Math.max(
+        0,
+        tabs.findIndex((t) => t.hash.split("/")[0] === key),
+      );
+      k = data[i];
+      tabs.forEach((t, j) =>
+        j === i ? t.setAttribute("aria-current", "page") : t.removeAttribute("aria-current"),
+      );
+      $("h1").textContent = titles[i];
+      $("#intro").textContent = intro[i];
+      $("#desc").textContent = notes[i];
+      $("#post").href = "https://jaredchu.com/posts/" + k.slug;
+      $("#dl").href = k.dir + "/responses.jsonl";
+      $("#dl").download = k.dir + ".jsonl";
+      $("#dl").textContent = `Tải JSONL · ${k.rows.length * 2} lượt`;
+      $("#csv").href = k.dir + "/measurements.csv";
+      $("#csv").download = k.dir + ".csv";
+      filter.replaceChildren(new Option("Tất cả các cặp", ""));
+      for (const [s, l] of Object.entries({ ...status, blank: "Không có chữ", blind: "Chấm mù" }))
+        if (s !== "stop" && k.rows.some((x) => x.flags.includes(s))) filter.add(new Option(l, s));
+      num.max = k.rows.length;
+      reset();
+      n = list.includes(+id) ? +id : [444, 147, 1][i];
+      draw();
+    }
+    filter.onchange = () => {
+      list = k.rows.flatMap((x, j) => (!filter.value || x.flags.includes(filter.value) ? [j + 1] : []));
+      show(list[0]);
+    };
+    $("#go").onclick = () => {
+      if (!num.value || !num.reportValidity()) {
+        num.value = n;
+        return;
+      }
+      reset();
+      show(+num.value);
+    };
+    num.onkeydown = (e) => {
+      if (e.key === "Enter") $("#go").click();
+    };
+    $("#prev").onclick = () => show(list[list.indexOf(n) - 1]);
+    $("#next").onclick = () => show(list[list.indexOf(n) + 1]);
+
+    tabs.forEach(
+      (t) =>
+        (t.onclick = () => {
+          if (t.hash === location.hash) openTab();
+        }),
+    );
+    window.onhashchange = openTab;
+    openTab();
+  </script>
+</html>

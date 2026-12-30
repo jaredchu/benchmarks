@@ -2,6 +2,8 @@
 
 Paired observations on December 28 and 29, 2026 (ICT). V = Viettel AI, F = DeepSeek on FPT AI Factory. This is a test of two API deployments under fixed instructions, not legal advice, a driving-test pass prediction or a ranking of model weights.
 
+[Visible responses](responses.jsonl) · [Read and regrade offline](../README.md#vai-comparisons-december-2026) · [Response terms](../DATA-LICENSE.md#model-responses)
+
 ## Offline replay
 
 From this directory, with Python 3.9+ and the standard library:
@@ -13,7 +15,7 @@ python3 -B -m unittest discover
 
 [replay.py](replay.py) verifies the CSV digest, order and pairs, then prints JSON. Compare it with [results.json](results.json), a derived snapshot, not an input to replay. No keys, network, PDFs or third-party packages needed. Tested with CPython 3.9.6 and 3.14.6. The seeded legal shuffle depends on Python's random sampling implementation.
 
-[measurements.csv](measurements.csv) contains 1,124 main observations (562 pairs) and eight metered pilot observations. Four pilot pairs use `pair=0`, `item=P1` through `P4`. Main pair numbers start at 1. Each pair has one row per provider, in actual call order. A separate first V pilot stopped before usage was available and is excluded. No raw responses, SSE frames, questions from the bank or answer options are included. Replay counts saved labels. It cannot independently re-grade historical responses.
+[measurements.csv](measurements.csv) contains 1,124 main observations (562 pairs) and eight metered pilot observations. Four pilot pairs use `pair=0`, `item=P1` through `P4`. Main pair numbers start at 1. Each pair has one row per provider, in actual call order. A separate first V pilot stopped before usage was available and is excluded. No raw API logs, SSE frames, bank questions or option text are included. Replay counts saved labels. For regrading use the separate answer file above.
 
 - `arm`, `item`, `variant`: condition, legal family or chapter question number, and D/S/H input variant for legal items. The variant is **not** sent to either API. For `absent`, D/S identify the original variant but the required decision is X.
 - `result`: legal decision or exam `ok`/`wrong`. Other labels: `format`, `empty`, `timeout`, `pilot`. All main failures remain in the denominator. `source_ok` and `field_ok` compare the returned citation ID and requested field with the key, even if the decision was wrong. Blank when not applicable.

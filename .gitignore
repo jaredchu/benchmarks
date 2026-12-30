@@ -24,5 +24,9 @@ private/
 runs/
 2026-12-29-vai-vs-deepseek-legal/*.pdf
 2026-12-29-vai-vs-deepseek-legal/inputs/
-# Only the reviewed December 9 answer file, not other captures.
+# Only reviewed answer files, not other captures.
 !/2026-12-09-deepseek-v4-1-flash/responses.jsonl
+!/2026-12-22-vai-vs-deepseek/responses.jsonl
+!/2026-12-29-vai-vs-deepseek-legal/responses.jsonl
+!/2026-12-29-vai-thinking/responses.jsonl
+/answers.html

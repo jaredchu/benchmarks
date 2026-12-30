@@ -39,3 +39,9 @@ The [December 9, 2026 response file](2026-12-09-deepseek-v4-1-flash/responses.js
 - `fpt`: [VN:DeepSeek-V4.1-Flash](https://factory.fpt.ai/models/vn-deepseek-v4.1-flash) provided by FPT AI Factory.
 
 This repository does not grant an MIT or CC BY license for either provider’s response text.
+
+The December 22, 28 and 29, 2026 `responses.jsonl` files record visible text from
+Viettel AI (`VAI-1.3`, V) and FPT AI Factory (`VN:DeepSeek-V4.1-Flash`, F).
+Responses may be wrong or incomplete. They are for verification, not legal or
+driving advice. No MIT or CC BY license is granted for the response text,
+including when displayed by the offline viewer.

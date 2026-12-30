@@ -4,6 +4,8 @@ Measured December 29, 2026 (ICT). This compares two API deployments on a fixed s
 
 See the [separate output-limit experiment](LIMITS.md) for 306 additional calls at 2,048, 4,096 and 8,192 tokens. They are not part of the 2,880 main observations below.
 
+[Visible responses](responses.jsonl) · [Read and regrade offline](../README.md#vai-comparisons-december-2026) · [Response terms](../DATA-LICENSE.md#model-responses)
+
 ## Recompute the results
 
 Keep the [original legal suite](../2026-12-29-vai-vs-deepseek-legal/) alongside this directory. Run here with Python 3.9+ (standard library, LF checkout):
@@ -13,7 +15,7 @@ python3 -B replay.py
 python3 -B -m unittest discover
 ```
 
-[Replay](replay.py) checks the [CSV](measurements.csv) digest, joins each row to the original key and compares A against B on the same pass and question. No credentials, network or PDFs required. It recomputes counts from labels, not by regrading private responses. [Study code](study.py) reconstructs request bodies and classifies new completed answers. [Live runner](live.py) is optional. No driving questions are used.
+[Replay](replay.py) checks the [CSV](measurements.csv) digest, joins each row to the original key and compares A against B on the same pass and question. No credentials, network or PDFs required. It recomputes counts from labels, not by regrading saved responses. [Study code](study.py) reconstructs request bodies and classifies new completed answers. [Live runner](live.py) is optional. No driving questions are used.
 
 | Mode | Thinking | Ask for explanation first | V full sets /72 | F full sets /72 |
 | --- | --- | --- | ---: | ---: |
